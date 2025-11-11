@@ -23,16 +23,23 @@
       --danger-color: #e74c3c;
     }
     
+    * {
+      box-sizing: border-box;
+    }
+    
     body {
       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
       min-height: 100vh;
+      margin: 0;
+      padding: 0;
     }
     
     .main-container {
       max-width: 1400px;
       margin: 0 auto;
-      padding: 20px;
+      padding: 15px;
+      width: 100%;
     }
     
     .card-main {
@@ -40,14 +47,14 @@
       border-radius: 20px;
       box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
       background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(10px);
       overflow: hidden;
+      width: 100%;
     }
     
     .card-header-custom {
       background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
       color: white;
-      padding: 2.5rem;
+      padding: clamp(1.5rem, 4vw, 2.5rem);
       text-align: center;
       border-bottom: none;
     }
@@ -55,11 +62,12 @@
     .card-header-custom h2 {
       margin: 0;
       font-weight: 600;
-      font-size: 2.2rem;
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      line-height: 1.3;
     }
     
     .card-body-custom {
-      padding: 2rem;
+      padding: clamp(1.2rem, 3vw, 2rem);
     }
     
     .filter-card {
@@ -69,12 +77,14 @@
       padding: 1.5rem;
       margin-bottom: 2rem;
       border: 1px solid rgba(0, 0, 0, 0.05);
+      width: 100%;
     }
     
     .form-label {
       font-weight: 600;
       color: var(--primary-color);
       margin-bottom: 0.5rem;
+      font-size: clamp(0.9rem, 2vw, 1rem);
     }
     
     .form-control, .form-select {
@@ -82,6 +92,7 @@
       border-radius: 10px;
       padding: 0.75rem 1rem;
       transition: all 0.3s ease;
+      font-size: clamp(0.9rem, 2vw, 1rem);
     }
     
     .form-control:focus, .form-select:focus {
@@ -97,11 +108,20 @@
       font-weight: 600;
       color: white;
       transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-size: clamp(0.9rem, 2vw, 1rem);
+      width: 100%;
+      max-width: 200px;
+      text-decoration: none;
     }
     
     .btn-primary-custom:hover {
       transform: translateY(-2px);
       box-shadow: 0 5px 15px rgba(52, 152, 219, 0.4);
+      color: white;
     }
     
     .btn-secondary-custom {
@@ -112,6 +132,14 @@
       font-weight: 600;
       color: white;
       transition: all 0.3s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-size: clamp(0.9rem, 2vw, 1rem);
+      width: 100%;
+      max-width: 200px;
+      text-decoration: none;
     }
     
     .btn-secondary-custom:hover {
@@ -127,11 +155,14 @@
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: clamp(0.8rem, 2vw, 0.9rem);
       transition: all 0.3s ease;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 5px;
+      width: 100%;
+      max-width: 200px;
     }
     
     .btn-certificado:hover {
@@ -147,12 +178,15 @@
       border-radius: 8px;
       text-decoration: none;
       font-weight: 600;
-      font-size: 0.9rem;
+      font-size: clamp(0.8rem, 2vw, 0.9rem);
       transition: all 0.3s ease;
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 5px;
       border: none;
+      width: 100%;
+      max-width: 200px;
     }
     
     .btn-exportar:hover {
@@ -165,6 +199,7 @@
       border-radius: 12px;
       overflow: hidden;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      width: 100%;
     }
     
     .table-custom thead {
@@ -176,13 +211,16 @@
       border: none;
       padding: 1rem;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: clamp(0.8rem, 2vw, 0.95rem);
+      white-space: nowrap;
     }
     
     .table-custom td {
       padding: 1rem;
       vertical-align: middle;
       border-color: #f1f3f4;
+      font-size: clamp(0.8rem, 2vw, 0.95rem);
+      word-break: break-word;
     }
     
     .table-custom tbody tr {
@@ -201,7 +239,7 @@
       font-weight: 600;
       padding: 0.4rem 0.7rem;
       border-radius: 20px;
-      font-size: 0.8rem;
+      font-size: clamp(0.7rem, 2vw, 0.8rem);
       margin-left: 0.5rem;
     }
     
@@ -221,6 +259,8 @@
       padding: 1rem;
       background: linear-gradient(135deg, #f8f9fa, #e9ecef);
       border-radius: 12px;
+      flex-wrap: wrap;
+      gap: 1rem;
     }
     
     .results-title {
@@ -230,6 +270,8 @@
       display: flex;
       align-items: center;
       gap: 0.5rem;
+      font-size: clamp(1rem, 2.5vw, 1.25rem);
+      flex-wrap: wrap;
     }
     
     .alert-custom {
@@ -237,6 +279,7 @@
       border: none;
       padding: 1.25rem;
       text-align: center;
+      width: 100%;
     }
     
     .alert-success-custom {
@@ -259,7 +302,7 @@
       color: white;
       padding: 0.3rem 0.8rem;
       border-radius: 20px;
-      font-size: 0.9rem;
+      font-size: clamp(0.8rem, 2vw, 0.9rem);
       font-weight: 600;
       margin-left: 1rem;
     }
@@ -271,7 +314,7 @@
     }
     
     .empty-state i {
-      font-size: 3rem;
+      font-size: clamp(2rem, 6vw, 3rem);
       margin-bottom: 1rem;
       opacity: 0.5;
     }
@@ -282,41 +325,276 @@
     }
     
     .certificate-animation {
-      font-size: 3rem;
+      font-size: clamp(2rem, 6vw, 3rem);
       animation: float 3s ease-in-out infinite;
     }
     
     .filter-buttons {
       display: flex;
       gap: 10px;
+      width: 100%;
     }
     
     @keyframes float {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-10px); }
     }
+
+    /* Cards para móviles */
+    .estudiante-card {
+      background: white;
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      border-left: 4px solid var(--accent-color);
+    }
     
-    @media (max-width: 768px) {
-      .card-header-custom h2 {
-        font-size: 1.8rem;
+    .estudiante-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    
+    .estudiante-name {
+      font-weight: bold;
+      color: var(--primary-color);
+      font-size: 1rem;
+      line-height: 1.3;
+    }
+    
+    .estudiante-ci {
+      font-size: 0.9rem;
+      color: #6c757d;
+      font-family: monospace;
+    }
+    
+    .estudiante-details {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.8rem;
+    }
+    
+    .estudiante-detail {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #f1f3f4;
+    }
+    
+    .detail-label {
+      font-weight: 600;
+      color: var(--primary-color);
+      font-size: 0.9rem;
+    }
+    
+    .detail-value {
+      text-align: right;
+      font-size: 0.9rem;
+    }
+    
+    .card-actions {
+      margin-top: 1rem;
+      display: flex;
+      justify-content: center;
+    }
+    
+    .actions-container {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      margin-top: 2rem;
+      padding-top: 1.5rem;
+      border-top: 2px solid #f1f3f4;
+      flex-wrap: wrap;
+    }
+    
+    /* Media Queries específicas */
+    @media (max-width: 1200px) {
+      .card-body-custom {
+        padding: 1.2rem;
+      }
+      
+      .filter-card {
+        padding: 1.2rem;
+      }
+    }
+    
+    @media (max-width: 992px) {
+      .main-container {
+        padding: 10px;
       }
       
       .card-body-custom {
-        padding: 1.5rem;
+        padding: 1rem;
+      }
+      
+      .filter-card {
+        padding: 1rem;
+        margin-bottom: 1.5rem;
+      }
+      
+      .table-custom th,
+      .table-custom td {
+        padding: 0.8rem 0.6rem;
       }
       
       .results-header {
         flex-direction: column;
-        gap: 1rem;
-        text-align: center;
+        align-items: flex-start;
+        text-align: left;
+      }
+    }
+    
+    @media (max-width: 768px) {
+      .card-header-custom {
+        padding: 1rem;
       }
       
-      .certificate-animation {
-        font-size: 2.5rem;
+      .card-header-custom h2 {
+        font-size: 1.4rem;
+      }
+      
+      .table-container {
+        display: none; /* Ocultamos tabla en móviles */
+      }
+      
+      .estudiantes-cards-container {
+        display: block; /* Mostramos cards en móviles */
       }
       
       .filter-buttons {
         flex-direction: column;
+      }
+      
+      .btn-primary-custom,
+      .btn-secondary-custom,
+      .btn-certificado,
+      .btn-exportar {
+        max-width: 100%;
+      }
+      
+      .results-title {
+        font-size: 1.1rem;
+      }
+      
+      .student-count {
+        margin-left: 0.5rem;
+        margin-top: 0.5rem;
+      }
+    }
+    
+    @media (min-width: 769px) {
+      .estudiantes-cards-container {
+        display: none; /* Ocultamos cards en desktop */
+      }
+    }
+    
+    @media (max-width: 576px) {
+      .main-container {
+        padding: 8px;
+      }
+      
+      .card-body-custom {
+        padding: 0.8rem;
+      }
+      
+      .filter-card {
+        padding: 0.8rem;
+        border-radius: 12px;
+      }
+      
+      .estudiante-card {
+        padding: 1rem;
+        margin-bottom: 0.8rem;
+      }
+      
+      .estudiante-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+      }
+      
+      .estudiante-detail {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.3rem;
+      }
+      
+      .detail-value {
+        text-align: left;
+        width: 100%;
+      }
+      
+      .card-actions {
+        margin-top: 1rem;
+      }
+      
+      .actions-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+      }
+      
+      .empty-state {
+        padding: 2rem;
+      }
+    }
+    
+    @media (max-width: 400px) {
+      .estudiante-name {
+        font-size: 0.9rem;
+      }
+      
+      .badge-custom {
+        font-size: 0.75rem;
+        padding: 0.3rem 0.6rem;
+      }
+      
+      .student-count {
+        font-size: 0.8rem;
+        padding: 0.2rem 0.6rem;
+      }
+      
+      .results-title {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+    
+    /* Mejoras para accesibilidad */
+    @media (prefers-reduced-motion: reduce) {
+      .btn-primary-custom:hover,
+      .btn-secondary-custom:hover,
+      .btn-certificado:hover,
+      .btn-exportar:hover,
+      .table-custom tbody tr:hover {
+        transform: none;
+      }
+      
+      .certificate-animation {
+        animation: none;
+      }
+    }
+    
+    /* Mejoras para impresión */
+    @media print {
+      .btn-primary-custom,
+      .btn-secondary-custom,
+      .btn-certificado,
+      .btn-exportar,
+      .actions-container,
+      .filter-card {
+        display: none !important;
+      }
+      
+      .card-main {
+        box-shadow: none;
+        background: white;
       }
     }
   </style>
@@ -428,6 +706,7 @@
                 </a>
               </div>
             </div>
+
             <!-- Paginación -->
             <?php if (isset($total_pages) && $total_pages > 1) { ?>
               <?php
@@ -448,8 +727,9 @@
                 </ul>
               </nav>
             <?php } ?>
-            <!-- Tabla de Resultados -->
-            <div class="table-responsive">
+
+            <!-- Tabla de Resultados (Desktop) -->
+            <div class="table-responsive table-container">
               <table class="table table-custom">
                 <thead>
                   <tr>
@@ -490,6 +770,43 @@
                 </tbody>
               </table>
             </div>
+
+            <!-- Cards de Resultados (Móviles) -->
+            <div class="estudiantes-cards-container">
+              <?php foreach ($estudiantes as $est) { 
+                $id = (int)$est['id'];
+                $nombre = htmlspecialchars(trim($est['nombre'] . ' ' . $est['apellidos']));
+                $especialidad = htmlspecialchars($est['especialidad']);
+                $espActivo = (int)$est['esp_activo'];
+                $url = $base_url . '/secretaria/certificados/generar?id=' . urlencode((string)$id);
+              ?>
+                <div class="estudiante-card">
+                  <div class="estudiante-header">
+                    <div>
+                      <div class="estudiante-name"><?= $nombre ?></div>
+                      <div class="estudiante-ci">CI: <?= htmlspecialchars($est['carnet_identidad']) ?></div>
+                    </div>
+                  </div>
+                  <div class="estudiante-details">
+                    <div class="estudiante-detail">
+                      <span class="detail-label">Especialidad:</span>
+                      <span class="detail-value">
+                        <?= $especialidad ?>
+                        <?php if ($espActivo === 0) { ?>
+                          <span class="badge-custom badge-inactive">Deshabilitada</span>
+                        <?php } ?>
+                      </span>
+                    </div>
+                  </div>
+                  <div class="card-actions">
+                    <a href="<?= $url ?>" class="btn-certificado">
+                      <i class="fas fa-file-pdf me-1"></i>Generar Certificado
+                    </a>
+                  </div>
+                </div>
+              <?php } ?>
+            </div>
+
           <?php } else { ?>
             <div class="alert alert-warning-custom alert-custom">
               <i class="fas fa-exclamation-triangle me-2"></i>
