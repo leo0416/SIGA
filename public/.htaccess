@@ -1,0 +1,25 @@
+RewriteEngine On
+
+# Proteger archivos y directorios sensibles
+<FilesMatch "\.(env|log|sql|htaccess)$">
+    Deny from all
+</FilesMatch>
+
+<FilesMatch "^\.">
+    Deny from all
+</FilesMatch>
+
+# Denegar acceso a directorios sensibles
+RewriteRule ^(app|storage|vendor|database|config) - [F,L]
+
+# Páginas de error personalizadas
+ErrorDocument 403 /SIGA/errors/403
+ErrorDocument 404 /SIGA/errors/404
+
+# Front Controller Pattern
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?url=/$1 [QSA,L]
+
+# Si acceden directamente a index.php sin parámetros
+RewriteRule ^index\.php$ index.php?url=/ [QSA,L]

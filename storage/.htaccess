@@ -1,0 +1,17 @@
+# Bloquear completamente el acceso al storage
+Order Deny,Allow
+Deny from all
+
+# Permitir acceso interno para descargas
+<FilesMatch "\.(sql|zip)$">
+    # Solo permitir acceso via PHP (descargas controladas)
+    Deny from all
+</FilesMatch>
+
+# Mostrar error 403
+ErrorDocument 403 "Acceso prohibido"
+
+# Prevenir ejecución de PHP
+<Files *.php>
+    Deny from all
+</Files>

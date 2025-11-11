@@ -1,0 +1,29 @@
+RewriteEngine On
+
+# Redirect all requests to public directory
+RewriteCond %{REQUEST_URI} !^/SIGA/public/
+RewriteRule ^(.*)$ public/$1 [L]
+
+# Bloquear acceso directo a archivos sensibles
+<Files "*.sql">
+    Deny from all
+</Files>
+
+<Files "*.env">
+    Deny from all
+</Files>
+
+<Files "*.log">
+    Deny from all
+</Files>
+
+# Proteger directorios críticos
+RewriteRule ^app/ - [F,L]
+RewriteRule ^storage/ - [F,L]
+RewriteRule ^vendor/ - [F,L]
+RewriteRule ^database/ - [F,L]
+RewriteRule ^config/ - [F,L]
+
+# Páginas de error personalizadas
+ErrorDocument 403 /SIGA/errors/403
+ErrorDocument 404 /SIGA/errors/404
