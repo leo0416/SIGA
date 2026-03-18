@@ -13,6 +13,7 @@
   <link href="<?= $base_url ?>/css/bootstrap.min.css" rel="stylesheet" />
   <link rel="stylesheet" href="<?= $base_url ?>/css/font-awesome/css/all.min.css">
   <style>
+    /* (Mantén todos los estilos que ya tenías) */
     :root {
       --primary-color: #2c3e50;
       --secondary-color: #3498db;
@@ -866,6 +867,24 @@
                 <?php endforeach; ?>
               </div>
 
+              <!-- Script para deshabilitar inputs del conjunto no visible al enviar -->
+              <script>
+              (function() {
+                const form = document.getElementById('formNotas');
+                if (form) {
+                  form.addEventListener('submit', function() {
+                    if (window.innerWidth >= 768) {
+                      // Escritorio: deshabilitar inputs de cards
+                      document.querySelectorAll('.asignaturas-cards-container input').forEach(i => i.disabled = true);
+                    } else {
+                      // Móvil: deshabilitar inputs de tabla
+                      document.querySelectorAll('.table-container input').forEach(i => i.disabled = true);
+                    }
+                  });
+                }
+              })();
+              </script>
+
               <?php if (!$bloquear_edicion): ?>
                 <div class="actions-container">
                   <button type="submit" name="registrar_notas" class="btn btn-primary-custom">
@@ -919,9 +938,42 @@
       const form = document.getElementById('formNotas');
       if (!form) return;
 
-      // Función para actualizar el resumen en tiempo real
+      // Función para aplicar clase visual según el valor de la nota
+      function aplicarClasePorNota(input) {
+        const value = input.value.trim();
+        if (value === '') {
+          input.classList.remove('is-valid', 'is-invalid');
+          return;
+        }
+        const numValue = parseInt(value, 10);
+        if (isNaN(numValue) || numValue < 0 || numValue > 100) {
+          // Fuera de rango o no numérico → inválido
+          input.classList.add('is-invalid');
+          input.classList.remove('is-valid');
+        } else {
+          // Dentro del rango: según aprobado/reprobado
+          if (numValue >= 60) {
+            input.classList.remove('is-invalid');
+            input.classList.add('is-valid');
+          } else {
+            input.classList.remove('is-valid');
+            input.classList.add('is-invalid');
+          }
+        }
+      }
+
+      // Función para actualizar el resumen en tiempo real (solo inputs visibles)
       function actualizarResumen() {
-        const inputs = document.querySelectorAll('.input-nota');
+        // Seleccionar solo los inputs del contenedor visible según el tamaño de pantalla
+        let inputs;
+        if (window.innerWidth >= 768) {
+          // Escritorio: inputs de la tabla
+          inputs = document.querySelectorAll('.table-container .input-nota');
+        } else {
+          // Móvil: inputs de las cards
+          inputs = document.querySelectorAll('.asignaturas-cards-container .input-nota');
+        }
+
         let totalAsignaturas = inputs.length;
         let completadas = 0;
         let aprobadas = 0;
@@ -932,21 +984,23 @@
         inputs.forEach(input => {
           const value = input.value.trim();
           const asignaturaId = input.getAttribute('data-asignatura-id');
+          // Nota: los badges y clases se actualizan para ambos conjuntos (tabla y card)
           const estadoBadge = document.getElementById(`estado-${asignaturaId}`);
           const estadoBadgeMobile = document.getElementById(`estado-mobile-${asignaturaId}`);
-          const fila = input.closest('tr');
+          const fila = document.querySelector(`tr[data-asignatura-id="${asignaturaId}"]`);
           const card = document.querySelector(`.asignatura-card[data-asignatura-id="${asignaturaId}"]`);
 
           if (value !== '' && !isNaN(parseInt(value, 10))) {
-            // Hay una nota válida
             completadas++;
             const nota = parseInt(value, 10);
             
             if (nota >= 60) {
               aprobadas++;
-              // Actualizar estado visual
-              estadoBadge.className = 'badge bg-success badge-estado estado-asignatura';
-              estadoBadge.textContent = 'Aprobada';
+              // Actualizar estado visual en ambos conjuntos
+              if (estadoBadge) {
+                estadoBadge.className = 'badge bg-success badge-estado estado-asignatura';
+                estadoBadge.textContent = 'Aprobada';
+              }
               if (estadoBadgeMobile) {
                 estadoBadgeMobile.className = 'badge bg-success badge-estado estado-asignatura';
                 estadoBadgeMobile.textContent = 'Aprobada';
@@ -955,8 +1009,10 @@
               if (card) card.className = 'asignatura-card asignatura-completada';
             } else {
               reprobadas++;
-              estadoBadge.className = 'badge bg-danger badge-estado estado-asignatura';
-              estadoBadge.textContent = 'Reprobada';
+              if (estadoBadge) {
+                estadoBadge.className = 'badge bg-danger badge-estado estado-asignatura';
+                estadoBadge.textContent = 'Reprobada';
+              }
               if (estadoBadgeMobile) {
                 estadoBadgeMobile.className = 'badge bg-danger badge-estado estado-asignatura';
                 estadoBadgeMobile.textContent = 'Reprobada';
@@ -969,8 +1025,10 @@
             // No hay nota o nota inválida
             todasCompletadas = false;
             todasAprobadas = false;
-            estadoBadge.className = 'badge bg-warning badge-estado estado-asignatura';
-            estadoBadge.textContent = 'Pendiente';
+            if (estadoBadge) {
+              estadoBadge.className = 'badge bg-warning badge-estado estado-asignatura';
+              estadoBadge.textContent = 'Pendiente';
+            }
             if (estadoBadgeMobile) {
               estadoBadgeMobile.className = 'badge bg-warning badge-estado estado-asignatura';
               estadoBadgeMobile.textContent = 'Pendiente';
@@ -991,8 +1049,6 @@
         
         if (todasCompletadas && todasAprobadas && <?= $grado_actual ?> > 0 && <?= $grado_actual ?> < 4) {
           estadoPromocion.innerHTML = '<span class="badge-estado bg-success fs-6"><i class="fas fa-check-circle me-2"></i>ESTUDIANTE LISTO PARA PROMOCIÓN</span>';
-          
-          // Mostrar u ocultar botón de promoción
           if (botonPromocionContainer) {
             botonPromocionContainer.style.display = 'block';
           }
@@ -1016,30 +1072,23 @@
         }, 500);
       }
 
-      // Escuchar cambios en todos los inputs de notas
+      // Escuchar cambios en todos los inputs de notas (ambos conjuntos)
       document.querySelectorAll('.input-nota').forEach(input => {
         input.addEventListener('input', function() {
-          // Validación en tiempo real
-          const value = this.value;
-          if (value === '') {
-            this.classList.remove('is-invalid', 'is-valid');
-          } else {
-            const numValue = parseInt(value, 10);
-            if (isNaN(numValue) || numValue < 0 || numValue > 100) {
-              this.classList.add('is-invalid');
-              this.classList.remove('is-valid');
-            } else {
-              this.classList.remove('is-invalid');
-              this.classList.add('is-valid');
-            }
-          }
+          aplicarClasePorNota(this);
           actualizarResumen();
         });
 
-        input.addEventListener('change', actualizarResumen);
+        input.addEventListener('change', function() {
+          actualizarResumen();
+        });
+
         input.addEventListener('blur', function() {
           // Ajustar valor al salir del campo
-          if (this.value === '') return;
+          if (this.value === '') {
+            actualizarResumen();
+            return;
+          }
           let v = Number(this.value);
           if (!Number.isFinite(v)) {
             this.value = '';
@@ -1049,6 +1098,8 @@
             if (v > 100) v = 100;
             this.value = v;
           }
+          // Reaplicar clases con el valor corregido
+          aplicarClasePorNota(this);
           actualizarResumen();
         });
       });
@@ -1070,8 +1121,16 @@
         });
       });
 
-      // Inicializar el resumen
+      // Inicializar el resumen y las clases de los inputs existentes
       actualizarResumen();
+      document.querySelectorAll('.input-nota').forEach(input => {
+        aplicarClasePorNota(input);
+      });
+
+      // Recalcular al cambiar el tamaño de la ventana (por si el usuario gira el móvil)
+      window.addEventListener('resize', function() {
+        actualizarResumen();
+      });
     })();
   </script>
 </body>

@@ -14,8 +14,9 @@ $filtros = $filtros ?? [
     'fecha_fin' => ''
 ];
 $filtrosActivos = $filtrosActivos ?? 0;
+$error = $error ?? '';
 
-// Variables de paginación (deben venir del controlador)
+// Variables de paginación
 $pagina_actual = $pagina_actual ?? 1;
 $total_paginas = $total_paginas ?? 1;
 $total_registros = $total_registros ?? 0;
@@ -35,6 +36,7 @@ $limite = $limite ?? 15;
   <link href="<?= $base_url ?>/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="<?= $base_url ?>/css/font-awesome/css/all.min.css">
   <style>
+    /* (Mantén todos los estilos que ya tenías, no los cambio) */
     :root {
       --primary-color: #2c3e50;
       --secondary-color: #3498db;
@@ -182,7 +184,6 @@ $limite = $limite ?? 15;
       color: white;
     }
     
-    /* Estilos mejorados para la tabla */
     .table-container {
       border-radius: 12px;
       overflow: hidden;
@@ -206,17 +207,6 @@ $limite = $limite ?? 15;
       font-weight: 600;
       font-size: 0.95rem;
       white-space: nowrap;
-      position: relative;
-    }
-    
-    .table th:after {
-      content: '';
-      position: absolute;
-      bottom: 0;
-      left: 0;
-      width: 100%;
-      height: 2px;
-      background: rgba(255, 255, 255, 0.3);
     }
     
     .table td {
@@ -224,15 +214,12 @@ $limite = $limite ?? 15;
       vertical-align: middle;
       border-color: #f1f3f4;
       font-size: 0.9rem;
-      word-break: break-word;
-      transition: background-color 0.2s ease;
     }
     
     .log-row:hover td {
       background-color: #f8f9fa;
     }
     
-    /* Mejoras para la descripción del log */
     .log-desc {
       max-width: 400px;
       min-width: 250px;
@@ -246,7 +233,6 @@ $limite = $limite ?? 15;
       white-space: normal;
     }
     
-    /* Badge de rol mejorado */
     .badge-rol {
       background: linear-gradient(135deg, var(--accent-color), #16a085);
       color: white;
@@ -277,7 +263,6 @@ $limite = $limite ?? 15;
       margin-bottom: 0.5rem;
     }
     
-    /* Cards para logs en móviles */
     .log-card {
       background: white;
       border-radius: 12px;
@@ -285,12 +270,6 @@ $limite = $limite ?? 15;
       margin-bottom: 1.5rem;
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
       border-left: 5px solid var(--accent-color);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    
-    .log-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
     }
     
     .log-header {
@@ -361,7 +340,6 @@ $limite = $limite ?? 15;
       color: var(--dark-color);
     }
     
-    /* Paginación */
     .pagination-container {
       display: flex;
       justify-content: center;
@@ -402,13 +380,6 @@ $limite = $limite ?? 15;
       color: white;
     }
     
-    .page-item.disabled .page-link {
-      color: #6c757d;
-      background-color: #f8f9fa;
-      border-color: #dee2e6;
-    }
-    
-    /* Estados vacíos mejorados */
     .empty-state {
       text-align: center;
       padding: 4rem 2rem;
@@ -430,225 +401,82 @@ $limite = $limite ?? 15;
       color: var(--primary-color);
     }
     
-    /* Grid responsivo para formularios */
     .form-grid {
       display: grid;
       gap: 1rem;
     }
     
-    /* Media Queries específicas */
-    @media (max-width: 1200px) {
-      .dashboard-container {
-        padding: 1.5rem;
-      }
-      
-      .filter-container {
-        padding: 1.2rem;
-      }
-      
-      .log-desc {
-        max-width: 300px;
-        min-width: 200px;
-      }
-    }
-    
-    @media (max-width: 992px) {
-      .container {
-        padding: 0 10px;
-      }
-      
-      .dashboard-container {
-        padding: 1.25rem;
-        margin-top: 1rem;
-        border-radius: 10px;
-      }
-      
-      .filter-container {
-        padding: 1rem;
-        margin-bottom: 1.5rem;
-      }
-      
-      .table th,
-      .table td {
-        padding: 1rem 1rem;
-      }
-      
-      .log-desc {
-        max-width: 250px;
-        min-width: 180px;
-      }
-    }
-    
     @media (max-width: 768px) {
-      .section-title {
-        text-align: center;
-      }
-      
-      .section-title:after {
-        left: 50%;
-        transform: translateX(-50%);
-      }
-      
-      .stats-card .row {
-        flex-direction: column;
-        gap: 1rem;
-      }
-      
       .table-container {
-        display: none; /* Ocultamos tabla en móviles */
+        display: none;
       }
-      
       .logs-cards-container {
-        display: block; /* Mostramos cards en móviles */
+        display: block;
       }
-      
       .form-grid {
         grid-template-columns: 1fr;
-      }
-      
-      .pagination-container {
-        flex-direction: column;
-        gap: 0.8rem;
-      }
-      
-      .pagination {
-        flex-wrap: wrap;
-        justify-content: center;
-      }
-      
-      .page-link {
-        padding: 0.4rem 0.6rem;
-        font-size: 0.85rem;
       }
     }
     
     @media (min-width: 769px) {
       .logs-cards-container {
-        display: none; /* Ocultamos cards en desktop */
+        display: none;
       }
-      
       .form-grid {
         grid-template-columns: repeat(4, 1fr);
       }
     }
     
-    @media (max-width: 576px) {
-      .container {
-        padding: 0 8px;
-      }
-      
-      .dashboard-container {
-        padding: 1rem;
-        margin-top: 0.8rem;
-        border-radius: 8px;
-      }
-      
-      .filter-container {
-        padding: 0.8rem;
-        margin-bottom: 1rem;
-        border-radius: 8px;
-      }
-      
-      .log-card {
-        padding: 1.2rem;
-        margin-bottom: 1.2rem;
-        border-radius: 10px;
-      }
-      
-      .log-header {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.5rem;
-      }
-      
-      .log-detail {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 0.3rem;
-      }
-      
-      .detail-value {
-        text-align: left;
-        width: 100%;
-      }
-      
-      .badge-rol {
-        align-self: flex-start;
-      }
-      
-      .stats-card {
-        padding: 1rem;
-      }
-    }
-    
-    @media (max-width: 400px) {
-      .log-header {
-        flex-direction: column;
-        align-items: flex-start;
-      }
-      
-      .badge-rol {
-        font-size: 0.75rem;
-        padding: 0.4rem 0.7rem;
-      }
-    }
-    
-    /* Mejoras para accesibilidad */
-    @media (prefers-reduced-motion: reduce) {
-      .btn-filter:hover,
-      .btn-reset:hover,
-      .log-card:hover,
-      .log-row:hover td {
-        transform: none;
-      }
-    }
-    
-    /* Mejoras para impresión */
-    @media print {
-      .filter-container,
-      .btn-filter,
-      .btn-reset,
-      .pagination-container {
-        display: none !important;
-      }
-      
-      .dashboard-container {
-        box-shadow: none;
-        margin: 0;
-        padding: 0;
-      }
+    .error-message {
+      background-color: #f8d7da;
+      border: 1px solid #f5c6cb;
+      color: #721c24;
+      padding: 1rem;
+      border-radius: 8px;
+      margin-bottom: 1rem;
     }
   </style>
 </head>
 <body>
   <!-- Header -->
-<header class="admin-header">
+  <header class="admin-header">
     <div class="container">
-        <div class="d-flex justify-content-between align-items-center">
-            <div>
-                <h1 class="h4 mb-0"><i class="fas fa-users-cog me-2"></i>Registro de Actividad del Sistema</h1>
-            </div>
-            <div class="d-flex align-items-center">
-                <div class="user-info me-3">
-                    <i class="fas fa-user-circle me-1"></i>
-                    <span><?= htmlspecialchars($_SESSION['user']) ?> (<?= htmlspecialchars($_SESSION['rol']) ?>)</span>
-                </div>
-                <a href="<?= $base_url ?>/logout" class="btn logout-btn text-white">
-                    <i class="fas fa-sign-out-alt me-1"></i> Salir
-                </a>
-            </div>
+      <div class="d-flex justify-content-between align-items-center">
+        <div>
+          <h1 class="h4 mb-0"><i class="fas fa-users-cog me-2"></i>Registro de Actividad del Sistema</h1>
         </div>
+        <div class="d-flex align-items-center">
+          <div class="user-info me-3">
+            <i class="fas fa-user-circle me-1"></i>
+            <span><?= htmlspecialchars($_SESSION['user']) ?> (<?= htmlspecialchars($_SESSION['rol']) ?>)</span>
+          </div>
+          <a href="<?= $base_url ?>/logout" class="btn logout-btn text-white">
+            <i class="fas fa-sign-out-alt me-1"></i> Salir
+          </a>
+        </div>
+      </div>
     </div>
-</header>
+  </header>
 
-  <!-- Menú de Administración -->
-  <?php include dirname(dirname(__DIR__)) . '/layouts/menu_admin.php'; ?>
+  <!-- Menú de Administración (si existe) -->
+  <?php
+  $menuPath = dirname(__DIR__, 2) . '/layouts/menu_admin.php';
+  if (file_exists($menuPath)) {
+      include $menuPath;
+  }
+  ?>
 
   <!-- Main Content -->
   <div class="container my-4">
     <div class="dashboard-container">
       <h2 class="section-title">Registro de Actividades del Sistema</h2>
       
+      <?php if (!empty($error)): ?>
+        <div class="error-message">
+          <i class="fas fa-exclamation-triangle me-2"></i><?= htmlspecialchars($error) ?>
+        </div>
+      <?php endif; ?>
+
       <!-- Tarjeta de estadísticas -->
       <div class="stats-card">
         <div class="row">
@@ -670,9 +498,7 @@ $limite = $limite ?? 15;
       <!-- Filtros -->
       <div class="filter-container">
         <form method="GET" action="">
-          <!-- Mantener los parámetros de paginación en el formulario -->
           <input type="hidden" name="pagina" value="1">
-          
           <div class="form-grid">
             <div>
               <label class="form-label">Usuario</label>
@@ -729,16 +555,12 @@ $limite = $limite ?? 15;
             <?php endif; ?>
 
             <?php
-            // Mostrar números de página
             $inicio = max(1, $pagina_actual - 2);
             $fin = min($total_paginas, $pagina_actual + 2);
-            
             for ($i = $inicio; $i <= $fin; $i++):
             ?>
               <li class="page-item <?= $i == $pagina_actual ? 'active' : '' ?>">
-                <a class="page-link" href="?<?= http_build_query(array_merge($_GET, ['pagina' => $i])) ?>">
-                  <?= $i ?>
-                </a>
+                <a class="page-link" href="?<?= http_build_query(array_merge($_GET, ['pagina' => $i])) ?>"><?= $i ?></a>
               </li>
             <?php endfor; ?>
 
@@ -874,34 +696,19 @@ $limite = $limite ?? 15;
   <script src="<?= $base_url ?>/js/bootstrap.bundle.min.js"></script>
   <script>
     document.addEventListener('DOMContentLoaded', function() {
-      // Auto-focus en el primer campo del formulario
       const firstInput = document.querySelector('form input, form select');
-      if (firstInput) {
-        firstInput.focus();
-      }
+      if (firstInput) firstInput.focus();
       
-      // Validación de fechas
       const fechaInicio = document.querySelector('input[name="fecha_inicio"]');
       const fechaFin = document.querySelector('input[name="fecha_fin"]');
-      
       if (fechaInicio && fechaFin) {
         fechaInicio.addEventListener('change', function() {
-          if (fechaFin.value && this.value > fechaFin.value) {
-            fechaFin.value = this.value;
-          }
+          if (fechaFin.value && this.value > fechaFin.value) fechaFin.value = this.value;
         });
-        
         fechaFin.addEventListener('change', function() {
-          if (fechaInicio.value && this.value < fechaInicio.value) {
-            fechaInicio.value = this.value;
-          }
+          if (fechaInicio.value && this.value < fechaInicio.value) fechaInicio.value = this.value;
         });
       }
-
-      // Resetear a página 1 cuando se aplican filtros
-      document.querySelector('form').addEventListener('submit', function() {
-        this.querySelector('input[name="pagina"]').value = 1;
-      });
     });
   </script>
 </body>

@@ -52,25 +52,33 @@ class Log extends Model {
         // Aplicar límite y offset si se proporcionan
         if ($limite !== null) {
             $sql .= " LIMIT ?";
-            $params[] = $limite;
-            
             if ($offset !== null) {
                 $sql .= " OFFSET ?";
-                $params[] = $offset;
             }
         } else {
             // Límite por defecto de 500 registros si no hay paginación
             $sql .= " LIMIT 500";
         }
         
-        // Ejecutar consulta principal
+        // Preparar la consulta
         $stmt = $this->db->prepare($sql);
         
-        if (!empty($params)) {
-            $stmt->execute($params);
-        } else {
-            $stmt->execute();
+        // Bind de parámetros de condiciones (los primeros)
+        $index = 1;
+        foreach ($params as $param) {
+            $stmt->bindValue($index++, $param, PDO::PARAM_STR);
         }
+        
+        // Bind de límite y offset si existen
+        if ($limite !== null) {
+            $stmt->bindValue($index++, $limite, PDO::PARAM_INT);
+            if ($offset !== null) {
+                $stmt->bindValue($index++, $offset, PDO::PARAM_INT);
+            }
+        }
+        
+        // Ejecutar
+        $stmt->execute();
         
         $logs = $stmt->fetchAll();
         

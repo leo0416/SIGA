@@ -5,7 +5,8 @@ class Controller {
         $data['base_url'] = BASE_URL;
         extract($data);
         
-        $viewPath = "app/views/{$view}.php";
+        // Usar ruta absoluta basada en la ubicación de este archivo
+        $viewPath = dirname(__DIR__) . "/views/{$view}.php";
         if (file_exists($viewPath)) {
             require_once $viewPath;
         } else {

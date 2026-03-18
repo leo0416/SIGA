@@ -2,27 +2,48 @@
 class Database {
     private static $instance = null;
     private $connection;
+    private $config;
 
     private function __construct() {
-        $config = $this->loadConfig();
+        $this->config = $this->loadConfig();
+        $this->connect();
+    }
 
+    private function connect() {
         try {
-            $dsn = "mysql:host={$config['host']};dbname={$config['database']};charset={$config['charset']}";
-            $this->connection = new PDO($dsn, $config['username'], $config['password'], [
-                PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
-                PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
-                PDO::ATTR_EMULATE_PREPARES => false
-            ]);
-            $this->connection->query("SELECT 1");
+            // Primero conectamos sin especificar la base de datos
+            $dsn = "mysql:host={$this->config['host']};charset={$this->config['charset']}";
+            $this->connection = new PDO($dsn, $this->config['username'], $this->config['password']);
+            $this->connection->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+            
+            // Verificar si la base de datos existe
+            $stmt = $this->connection->query("SELECT SCHEMA_NAME FROM INFORMATION_SCHEMA.SCHEMATA WHERE SCHEMA_NAME = '{$this->config['database']}'");
+            if (!$stmt->fetch()) {
+                // La base de datos no existe, lanzamos una excepción especial
+                throw new Exception('DB_NOT_FOUND');
+            }
+            // Si existe, seleccionarla
+            $this->connection->exec("USE `{$this->config['database']}`");
         } catch (PDOException $e) {
-            error_log("Error de conexión a la base de datos: " . $e->getMessage());
-            throw new Exception("Error de conexión: " . $e->getMessage());
+            // Si el error es por base de datos desconocida, también lanzamos la excepción especial
+            if ($e->getCode() == 1049) { // Unknown database
+                throw new Exception('DB_NOT_FOUND');
+            }
+            throw $e;
         }
     }
 
     public static function getInstance() {
         if (self::$instance === null) {
-            self::$instance = new self();
+            try {
+                self::$instance = new self();
+            } catch (Exception $e) {
+                if ($e->getMessage() === 'DB_NOT_FOUND') {
+                    // Relanzamos para que el index lo capture
+                    throw $e;
+                }
+                throw $e;
+            }
         }
         return self::$instance;
     }
@@ -31,7 +52,25 @@ class Database {
         return $this->connection;
     }
 
+    /**
+     * Obtiene una conexión PDO sin seleccionar base de datos.
+     * Útil para instalación o creación de BD.
+     */
+    public static function getConnectionWithoutDB() {
+        $config = self::loadConfigStatic();
+        $dsn = "mysql:host={$config['host']};charset={$config['charset']}";
+        $pdo = new PDO($dsn, $config['username'], $config['password'], [
+            PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+            PDO::MYSQL_ATTR_MULTI_STATEMENTS => true
+        ]);
+        return $pdo;
+    }
+
     private function loadConfig() {
+        return self::loadConfigStatic();
+    }
+
+    private static function loadConfigStatic() {
         $configPath = dirname(__DIR__) . '/config/database.php';
         if (file_exists($configPath)) {
             $config = require $configPath;

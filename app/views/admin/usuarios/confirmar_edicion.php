@@ -160,7 +160,10 @@ $id = $id ?? '';
   <div class="container my-4">
     <div class="confirmation-container">
       <h2 class="confirmation-title">Confirmar Cambios del Usuario</h2>
-      
+      <div class="alert alert-warning text-center">
+        <i class="fas fa-exclamation-triangle me-2"></i>
+        <strong>Por favor cierre sesión una vez que alla aceptado los cambios</strong>
+      </div>
       <p class="text-center mb-4">Revisa los cambios que se aplicarán al usuario <strong><?= htmlspecialchars($datosOriginales['user'] ?? '') ?></strong>:</p>
       
       <table class="changes-table">

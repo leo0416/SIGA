@@ -1,6 +1,6 @@
 -- Backup generado automáticamente
--- Fecha: 2025-11-03 09:57:16
--- Base de datos: if0_40296545_centro_docente
+-- Fecha: 2026-03-04 01:21:38
+-- Base de datos: centro_estudios
 
 SET FOREIGN_KEY_CHECKS=0;
 
@@ -32,7 +32,7 @@ INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('79', 'Seguridad Informática', '1', '3', '3', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('80', 'Proyecto de Software', '1', '3', '5', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('81', 'Inteligencia Artificial', '1', '3', '3', 'ACTIVA');
-INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('82', 'Contabilidad I', '2', '1', '4', 'INACTIVA');
+INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('82', 'Contabilidad I', '2', '1', '4', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('83', 'Matemática Financiera', '2', '1', '3', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('84', 'Derecho Comercial', '2', '1', '3', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('85', 'Informática Aplicada', '2', '1', '3', 'ACTIVA');
@@ -68,10 +68,10 @@ INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('115', 'Gestión de Proyectos', '4', '3', '3', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('116', 'Planificación Estratégica', '4', '3', '4', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('117', 'Emprendimiento', '4', '3', '3', 'ACTIVA');
-INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('118', 'Agronomía I', '5', '1', '4', 'INACTIVA');
-INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('119', 'Suelos y Fertilizantes', '5', '1', '3', 'INACTIVA');
-INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('120', 'Botánica', '5', '1', '3', 'INACTIVA');
-INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('121', 'Meteorología', '5', '1', '3', 'INACTIVA');
+INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('118', 'Agronomía I', '5', '1', '4', 'ACTIVA');
+INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('119', 'Suelos y Fertilizantes', '5', '1', '3', 'ACTIVA');
+INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('120', 'Botánica', '5', '1', '3', 'ACTIVA');
+INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('121', 'Meteorología', '5', '1', '3', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('122', 'Agronomía II', '5', '2', '4', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('123', 'Fitopatología', '5', '2', '3', 'ACTIVA');
 INSERT INTO `asignaturas` (`id`, `nombre`, `especialidad_id`, `grado`, `creditos`, `estado`) VALUES ('124', 'Riego y Drenaje', '5', '2', '3', 'ACTIVA');
@@ -103,7 +103,7 @@ CREATE TABLE `backup_automatico_config` (
 ) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
 -- Volcado de datos para tabla: `backup_automatico_config`
-INSERT INTO `backup_automatico_config` (`id`, `habilitado`, `tipo`, `frecuencia`, `hora_ejecucion`, `dia_semana`, `dia_mes`, `mantener_backups`, `ultima_ejecucion`, `proxima_ejecucion`, `created_at`, `updated_at`) VALUES ('1', '1', 'completo', 'diario', '05:00:00', '1', '16', '15', NULL, '2025-11-04 05:00:00', '2025-11-02 17:21:32', '2025-11-03 06:09:13');
+INSERT INTO `backup_automatico_config` (`id`, `habilitado`, `tipo`, `frecuencia`, `hora_ejecucion`, `dia_semana`, `dia_mes`, `mantener_backups`, `ultima_ejecucion`, `proxima_ejecucion`, `created_at`, `updated_at`) VALUES ('1', '1', 'completo', 'diario', '05:00:00', '1', '16', '15', NULL, '2025-11-04 05:00:00', '2025-11-02 20:21:32', '2025-11-03 13:35:18');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `direcciones`
@@ -117,7 +117,7 @@ CREATE TABLE `direcciones` (
   `municipio` varchar(120) NOT NULL,
   `provincia` varchar(120) NOT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=98 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=103 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `direcciones`
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('6', 'Calle Martí', '123', 'Luz y Caballero', 'Centro', 'Songo-La Maya', 'Santiago de Cuba');
@@ -125,7 +125,6 @@ INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `mu
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('9', 'Carretera del Caney', 'Km 1.5', 'Vía La Isabelica', 'Alturas de Versailles', 'Santiago de Cuba', 'Santiago de Cuba');
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('10', 'Calle 5', '67', 'B y C', 'Micro 9', 'Songo-La Maya', 'Santiago de Cuba');
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('11', 'Avenida Hatuey', '234', 'Patria y Justicia', 'El Caney', 'Santiago de Cuba', 'Santiago de Cuba');
-INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('12', 'Calle Maceo', '89', 'Martí y Gómez', 'Centro Ciudad', 'Palma Soriano', 'Santiago de Cuba');
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('13', 'Carretera Central', 'Km 12', 'Vía a Contramaestre', 'Pueblo Nuevo', 'Contramaestre', 'Santiago de Cuba');
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('14', 'Calle 12', '156', '3ra y 5ta', 'Reparto Ferreiro', 'San Luis', 'Santiago de Cuba');
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('15', 'Avenida de Céspedes', '278', 'Hartmann y Pío Rosado', 'Los Olmos', 'Santiago de Cuba', 'Santiago de Cuba');
@@ -203,6 +202,8 @@ INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `mu
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('93', 'Calle 51', '154', '6ta y 8va', 'Nueva Esperanza', 'Songo-La Maya', 'Santiago de Cuba');
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('94', 'Calle 52', '276', '9na y 11na', 'Nuevo Progreso', 'Contramaestre', 'Santiago de Cuba');
 INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('95', 'Avenida Progreso', '321', 'Progreso y Desarrollo', 'Zona de Progreso', 'San Luis', 'Santiago de Cuba');
+INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('100', 'asda', 'asda', 'asdad', 'asdad', 'Cerro', 'La Habana');
+INSERT INTO `direcciones` (`id`, `calle`, `numero`, `entrecalles`, `barrio`, `municipio`, `provincia`) VALUES ('102', 'Carretera Luis Lazo', 'Km 2 1/2', 'Ezquina Camino', 'La Sabaneta', 'Minas de Matahambre', 'Pinar del Río');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `especialidades`
@@ -214,14 +215,15 @@ CREATE TABLE `especialidades` (
   `nivel` varchar(30) NOT NULL,
   PRIMARY KEY (`id`),
   UNIQUE KEY `nombre` (`nombre`)
-) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `especialidades`
 INSERT INTO `especialidades` (`id`, `nombre`, `activo`, `nivel`) VALUES ('1', 'Informática', '1', 'Técnico Medio');
-INSERT INTO `especialidades` (`id`, `nombre`, `activo`, `nivel`) VALUES ('2', 'Contabilidad', '0', 'Técnico Medio');
-INSERT INTO `especialidades` (`id`, `nombre`, `activo`, `nivel`) VALUES ('3', 'Electrónica', '0', 'Técnico Medio');
+INSERT INTO `especialidades` (`id`, `nombre`, `activo`, `nivel`) VALUES ('2', 'Contabilidad', '1', 'Técnico Medio');
+INSERT INTO `especialidades` (`id`, `nombre`, `activo`, `nivel`) VALUES ('3', 'Electrónica', '1', 'Técnico Medio');
 INSERT INTO `especialidades` (`id`, `nombre`, `activo`, `nivel`) VALUES ('4', 'Administración', '1', 'Técnico Medio');
-INSERT INTO `especialidades` (`id`, `nombre`, `activo`, `nivel`) VALUES ('5', 'Agronomía', '0', 'Técnico Medio');
+INSERT INTO `especialidades` (`id`, `nombre`, `activo`, `nivel`) VALUES ('5', 'Agronomía', '1', 'Técnico Medio');
+INSERT INTO `especialidades` (`id`, `nombre`, `activo`, `nivel`) VALUES ('11', 'Adriana', '1', 'Técnico Medio');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `estudiante_representante`
@@ -237,21 +239,15 @@ CREATE TABLE `estudiante_representante` (
   KEY `representante_id` (`representante_id`),
   CONSTRAINT `est_rep_ibfk_1` FOREIGN KEY (`estudiante_id`) REFERENCES `estudiantes` (`id`) ON DELETE CASCADE,
   CONSTRAINT `est_rep_ibfk_2` FOREIGN KEY (`representante_id`) REFERENCES `representantes` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=255 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=261 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `estudiante_representante`
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('71', '6', '11', '1');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('72', '6', '12', '0');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('73', '7', '13', '1');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('74', '7', '14', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('77', '9', '17', '1');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('78', '9', '18', '0');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('79', '10', '19', '1');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('80', '10', '20', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('81', '11', '21', '1');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('82', '11', '22', '0');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('83', '12', '23', '1');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('84', '12', '24', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('85', '13', '25', '1');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('86', '13', '26', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('87', '14', '27', '1');
@@ -278,8 +274,6 @@ INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('108', '24', '48', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('109', '25', '49', '1');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('110', '25', '50', '0');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('111', '26', '51', '1');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('112', '26', '52', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('113', '27', '53', '1');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('114', '27', '54', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('115', '28', '55', '1');
@@ -304,8 +298,6 @@ INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('134', '37', '74', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('135', '38', '75', '1');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('136', '38', '76', '0');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('137', '39', '77', '1');
-INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('138', '39', '78', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('139', '40', '79', '1');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('140', '40', '80', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('141', '41', '81', '1');
@@ -406,6 +398,10 @@ INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('248', '94', '188', '0');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('249', '95', '189', '1');
 INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('250', '95', '190', '0');
+INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('257', '99', '197', '1');
+INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('258', '99', '198', '0');
+INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('259', '100', '199', '1');
+INSERT INTO `estudiante_representante` (`id`, `estudiante_id`, `representante_id`, `es_principal`) VALUES ('260', '100', '200', '0');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `estudiantes`
@@ -429,15 +425,12 @@ CREATE TABLE `estudiantes` (
   KEY `especialidad_id` (`especialidad_id`),
   CONSTRAINT `estudiantes_ibfk_1` FOREIGN KEY (`direccion_id`) REFERENCES `direcciones` (`id`) ON DELETE SET NULL,
   CONSTRAINT `estudiantes_ibfk_2` FOREIGN KEY (`especialidad_id`) REFERENCES `especialidades` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=98 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=101 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `estudiantes`
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('6', 'Alejandro', 'Martínez González', '05121612345', '2005-12-16', 'MASCULINO', '52849124', '6', '1', '1', 'ACTIVO', NULL);
-INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('7', 'Camila', 'Rodríguez Fernández', '05121512346', '2005-12-15', 'FEMENINO', '52637846', '7', '1', '1', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('9', 'Valentina', 'López Mendoza', '05121312348', '2005-12-13', 'FEMENINO', '52789457', '9', '1', '1', 'ACTIVO', NULL);
-INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('10', 'Sebastián', 'García Ruiz', '05121212349', '2005-12-12', 'MASCULINO', '52345679', '10', '1', '0', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('11', 'Isabella', 'Pérez Ramírez', '05121112350', '2005-12-11', 'FEMENINO', '52987655', '11', '1', '1', 'ACTIVO', NULL);
-INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('12', 'Mateo', 'Díaz Herrera', '04121612351', '2004-12-16', 'MASCULINO', '52123457', '12', '1', '2', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('13', 'Sofía', 'Núñez Vega', '04121512352', '2004-12-15', 'FEMENINO', '52876544', '13', '1', '2', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('14', 'Samuel', 'Castro Rojas', '04121412353', '2004-12-14', 'MASCULINO', '52234568', '14', '1', '2', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('15', 'Emma', 'Mendoza Ponce', '04121312354', '2004-12-13', 'FEMENINO', '52765433', '15', '1', '2', 'ACTIVO', NULL);
@@ -451,7 +444,6 @@ INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fec
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('23', 'Valeria', 'Aguilar Fuentes', '03121112362', '2003-12-11', 'FEMENINO', '52678902', '23', '1', '3', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('24', 'Adrián', 'Ríos Mendoza', '05121612363', '2005-12-16', 'MASCULINO', '52210988', '24', '2', '1', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('25', 'Renata', 'Paredes León', '05121512364', '2005-12-15', 'FEMENINO', '52890124', '25', '2', '1', 'ACTIVO', NULL);
-INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('26', 'Joaquín', 'Cordero Rivas', '05121412365', '2005-12-14', 'MASCULINO', '52345610', '26', '2', '0', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('27', 'Antonella', 'Montes Díaz', '05121312366', '2005-12-13', 'FEMENINO', '52765410', '27', '2', '1', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('28', 'Emilio', 'Solís Romero', '05121212367', '2005-12-12', 'MASCULINO', '52123410', '28', '2', '1', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('29', 'Florencia', 'Reyes Pozo', '05121112368', '2005-12-11', 'FEMENINO', '52678935', '29', '2', '1', 'ACTIVO', NULL);
@@ -464,7 +456,6 @@ INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fec
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('36', 'Bruno', 'Guzmán Pacheco', '03121612375', '2003-12-16', 'MASCULINO', '52198713', '36', '2', '3', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('37', 'Zoe', 'Santana Méndez', '03121512376', '2003-12-15', 'FEMENINO', '52789468', '37', '2', '3', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('38', 'Fernando', 'Rangel Silva', '03121412377', '2003-12-14', 'MASCULINO', '52234591', '38', '2', '3', 'ACTIVO', NULL);
-INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('39', 'Abril', 'Camacho Rojas', '03121312378', '2003-12-13', 'FEMENINO', '52876591', '39', '2', '0', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('40', 'Ricardo', 'Ibarra Montes', '03121212379', '2003-12-12', 'MASCULINO', '52345635', '40', '2', '3', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('41', 'Clara', 'Peralta Cruz', '03121112380', '2003-12-11', 'FEMENINO', '52637891', '41', '2', '3', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('42', 'Gonzalo', 'Zúñiga Peña', '05121612381', '2005-12-16', 'MASCULINO', '52432146', '42', '3', '1', 'ACTIVO', NULL);
@@ -515,6 +506,8 @@ INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fec
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('93', 'Dorotea', 'Vargas Guzmán', '03121312432', '2003-12-13', 'FEMENINO', '52765481', '93', '5', '3', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('94', 'Leandro', 'Pacheco Santana', '03121212433', '2003-12-12', 'MASCULINO', '52234516', '94', '5', '3', 'ACTIVO', NULL);
 INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('95', 'Celeste', 'Méndez Rangel', '03121112434', '2003-12-11', 'FEMENINO', '52876516', '95', '5', '3', 'ACTIVO', NULL);
+INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('99', 'Adriana', 'Perez', '01234567890', '2004-07-15', 'FEMENINO', '56782213', '100', '2', '1', 'ACTIVO', '01234567890.jpg');
+INSERT INTO `estudiantes` (`id`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_id`, `especialidad_id`, `grado`, `estado`, `foto`) VALUES ('100', 'Leonardo', 'Díaz', '99041602385', '1999-04-16', 'MASCULINO', '52049116', '102', '4', '3', 'ACTIVO', 'fotos/99041602385.jpg');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `estudiantes_bajas`
@@ -541,11 +534,13 @@ CREATE TABLE `estudiantes_bajas` (
   KEY `especialidad_id` (`especialidad_id`),
   KEY `fecha_baja` (`fecha_baja`),
   KEY `estudiante_id_original` (`estudiante_id_original`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `estudiantes_bajas`
 INSERT INTO `estudiantes_bajas` (`id`, `estudiante_id_original`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_completa`, `especialidad_id`, `especialidad_nombre`, `grado`, `estado`, `foto`, `fecha_baja`, `motivo_baja`, `usuario_baja`) VALUES ('1', '8', 'Julia', 'Hernández Castro', '05121412347', '2005-12-14', 'FEMENINO', '52456790', 'Calle: Calle 8 #302 Entre: 7ma y 9na, Barrio: Reparto Sueño, Pinar del Río, Pinar del Río', '1', 'Informática', '1', 'ACTIVO', NULL, '2025-10-30 01:25:32', 'ELIMINACIÓN POR SECRETARÍA', 'Adriana');
 INSERT INTO `estudiantes_bajas` (`id`, `estudiante_id_original`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_completa`, `especialidad_id`, `especialidad_nombre`, `grado`, `estado`, `foto`, `fecha_baja`, `motivo_baja`, `usuario_baja`) VALUES ('2', '45', 'Diana', 'Ortega Salazar', '05121312384', '2005-12-13', 'FEMENINO', '52890168', 'Calle: Calle 19 #267 Entre: G y H, Barrio: Reparto Modelo, San Luis, Santiago de Cuba', '3', 'Electrónica', '1', 'ACTIVO', NULL, '2025-10-30 01:26:25', 'ELIMINACIÓN POR SECRETARÍA', 'Adriana');
+INSERT INTO `estudiantes_bajas` (`id`, `estudiante_id_original`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_completa`, `especialidad_id`, `especialidad_nombre`, `grado`, `estado`, `foto`, `fecha_baja`, `motivo_baja`, `usuario_baja`) VALUES ('3', '98', 'Leonardo', 'Díaz', '99041602385', '1999-04-16', 'MASCULINO', '52049116', 'Luis Lazo, No. Km 2 1/2, e/ Carretera la Presa, Camino La Sabaneta, Pinar del Río, Pinar del Río', '1', 'Informática', '1', 'BAJA', '99041602385.jpg', '2025-11-04 21:11:47', 'Salida del País', 'adriana');
+INSERT INTO `estudiantes_bajas` (`id`, `estudiante_id_original`, `nombre`, `apellidos`, `carnet_identidad`, `fecha_nacimiento`, `sexo`, `telefono`, `direccion_completa`, `especialidad_id`, `especialidad_nombre`, `grado`, `estado`, `foto`, `fecha_baja`, `motivo_baja`, `usuario_baja`) VALUES ('4', '12', 'Mateo', 'Díaz perez', '04121612351', '2004-12-16', 'MASCULINO', '52123457', 'Calle Maceo, No. 89, e/ Martí y Gómez, Centro Ciudad, Palma Soriano, Santiago de Cuba', '1', 'Informática', '3', 'BAJA', NULL, '2026-03-03 19:15:23', 'ELIMINACIÓN POR SECRETARÍA', 'adriana');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `log_operaciones`
@@ -561,7 +556,7 @@ CREATE TABLE `log_operaciones` (
   KEY `idx_usuario` (`usuario`),
   KEY `idx_rol` (`rol`),
   KEY `idx_fecha` (`fecha`)
-) ENGINE=InnoDB AUTO_INCREMENT=383 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=641 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `log_operaciones`
 INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('1', '2025-10-21 20:43:10', 'leo', 'administrador', 'Crear usuario', 'Se creó el usuario Adriana Perez con rol secretaria y nombre de usuario \'adriana\'.');
@@ -946,6 +941,264 @@ INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descr
 INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('380', '2025-11-03 09:56:04', 'leo', 'administrador', 'Eliminar Backup', 'Backup eliminado: backup_full_20251102_224404.sql');
 INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('381', '2025-11-03 09:56:35', 'leo', 'administrador', 'Eliminar Backup', 'Backup eliminado: backup_full_20251103_005021.sql');
 INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('382', '2025-11-03 09:56:52', 'leo', 'administrador', 'Eliminar Backup', 'Backup eliminado: backup_full_20251103_005949.sql');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('383', '2025-11-03 09:57:16', 'leo', 'administrador', 'Exportar', 'Copia generada: storage/backups/backup_full_20251103_145716.sql');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('384', '2025-11-03 10:01:43', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('385', '2025-11-03 10:01:44', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('386', '2025-11-03 10:03:21', 'leo', 'administrador', 'Exportar estadísticas', 'El usuario exportó las estadísticas del centro a CSV.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('387', '2025-11-03 10:04:56', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('388', '2025-11-03 10:05:03', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('389', '2025-11-03 10:05:53', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('390', '2025-11-03 10:06:09', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('391', '2025-11-03 11:26:52', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('392', '2025-11-03 11:27:29', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('393', '2025-11-03 11:27:36', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('394', '2025-11-03 11:27:39', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('395', '2025-11-03 11:27:45', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('396', '2025-11-03 11:57:50', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('397', '2025-11-03 13:32:47', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('398', '2025-11-03 13:32:52', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('399', '2025-11-03 13:32:59', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('400', '2025-11-03 13:33:06', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('401', '2025-11-03 13:33:34', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('402', '2025-11-03 13:34:52', 'leo', 'administrador', 'Configurar Backup Automático', 'Configuración actualizada: diario a las 05:00');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('403', '2025-11-03 13:35:18', 'leo', 'administrador', 'Configurar Backup Automático', 'Configuración actualizada: diario a las 05:00');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('404', '2025-11-03 13:36:06', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('405', '2025-11-03 14:00:24', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('406', '2025-11-03 14:00:30', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('407', '2025-11-03 14:01:10', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('408', '2025-11-03 20:06:49', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('409', '2025-11-03 20:06:59', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('410', '2025-11-03 20:10:20', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('411', '2025-11-03 20:10:25', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('412', '2025-11-03 20:10:34', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('413', '2025-11-03 20:10:36', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('414', '2025-11-03 20:10:41', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('415', '2025-11-03 20:10:50', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('416', '2025-11-03 20:10:53', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('417', '2025-11-03 20:22:25', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('418', '2025-11-03 20:22:30', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('419', '2025-11-03 20:28:48', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('420', '2025-11-03 20:35:20', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('421', '2025-11-03 20:35:24', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('422', '2025-11-03 22:00:47', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('423', '2025-11-03 22:00:51', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('424', '2025-11-03 22:01:18', 'leo', 'administrador', 'Crear usuario', 'Se creó el usuario lolo asdad con rol secretaria y nombre de usuario \'lolo\'.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('425', '2025-11-03 22:01:34', 'leo', 'administrador', 'Eliminar usuario', 'Usuario eliminado: lolo asdad (lolo)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('426', '2025-11-03 22:01:35', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('427', '2025-11-03 22:01:42', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('428', '2025-11-03 16:10:37', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Abril Camacho Rojas; CI: 03121312378; Especialidad: Contabilidad. Asignaturas aprobadas 3er año: Análisis Financiero (100.00), Auditoría II (100.00), Contabilidad III (100.00), Gestión Tributaria (100.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('429', '2025-11-03 22:32:45', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('430', '2025-11-03 22:32:48', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('431', '2025-11-03 22:32:49', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('432', '2025-11-03 22:32:58', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('433', '2025-11-03 22:33:03', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('434', '2025-11-03 22:33:06', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('435', '2025-11-03 23:18:11', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('436', '2025-11-03 23:18:15', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('437', '2025-11-03 23:18:20', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('438', '2025-11-03 23:18:23', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('439', '2025-11-03 23:32:05', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('440', '2025-11-03 23:32:08', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('441', '2025-11-03 23:32:13', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('442', '2025-11-03 23:32:18', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('443', '2025-11-03 23:52:44', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('444', '2025-11-03 23:52:48', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('445', '2025-11-03 23:53:19', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('446', '2025-11-03 23:53:25', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('447', '2025-11-03 23:53:27', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('448', '2025-11-03 23:53:31', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('449', '2025-11-03 23:53:34', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('450', '2025-11-04 00:07:46', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('451', '2025-11-04 00:07:49', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('452', '2025-11-04 00:08:03', 'leo', 'administrador', 'Habilitar especialidades masivamente', 'Se ejecutó acción masiva \'habilitar\' sobre 5 especialidades.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('453', '2025-11-04 00:08:11', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('454', '2025-11-04 00:08:15', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('455', '2025-11-04 01:38:09', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('456', '2025-11-04 01:38:12', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('457', '2025-11-04 01:38:17', 'leo', 'administrador', 'Deshabilitar especialidad', 'Se deshabilitar la especialidad \'Agronomía\' (Técnico Medio).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('458', '2025-11-04 01:38:19', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('459', '2025-11-04 01:38:22', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('460', '2025-11-03 20:09:10', 'adriana', 'secretaria', 'Matricular estudiante', 'Matriculación: Leonardo Díaz; CI: 99041602385; Especialidad: Informática; Grado: 1');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('461', '2025-11-04 03:35:37', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('462', '2025-11-04 03:35:54', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('463', '2025-11-04 00:59:48', 'admin', 'secretaria', 'Matricular estudiante', 'Matriculación: Adriana Perez; CI: 01234567890; Especialidad: Contabilidad; Grado: 1');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('464', '2025-11-04 07:09:25', 'admin', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('465', '2025-11-04 07:09:28', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('466', '2025-11-04 07:09:31', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('467', '2025-11-04 07:09:34', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('468', '2025-11-04 07:09:35', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('469', '2025-11-04 07:14:40', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('470', '2025-11-05 02:31:44', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('471', '2025-11-04 21:11:47', 'adriana', 'secretaria', 'Dar de baja estudiante', 'Baja de estudiante: Leonardo Díaz (CI: 99041602385). Especialidad: Informática. Grado: 1. Motivo: Salida del País');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('472', '2025-11-07 03:21:45', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('473', '2025-11-07 04:01:51', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('474', '2025-11-07 04:02:15', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('475', '2025-11-07 04:03:08', 'leo', 'administrador', 'Activar asignaturas masivamente', 'Se ejecutó acción masiva \'activar\' sobre 4 asignaturas.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('476', '2025-11-07 04:03:46', 'leo', 'administrador', 'Activar asignatura', 'Se activar la asignatura \'Contabilidad I\' en la especialidad \'Contabilidad\' (grado 1).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('477', '2025-11-07 04:03:51', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('478', '2025-11-07 04:03:55', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('479', '2025-11-07 04:04:01', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('480', '2025-11-07 04:04:04', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('481', '2025-11-07 04:04:09', 'leo', 'administrador', 'Habilitar especialidad', 'Se habilitar la especialidad \'Agronomía\' (Técnico Medio).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('482', '2025-11-07 04:04:10', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('483', '2025-11-07 04:04:13', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('484', '2025-11-07 04:04:31', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('485', '2025-11-09 03:44:11', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('486', '2025-11-08 22:14:53', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Informática\' grado 1. Notas registradas/actualizadas: 2');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('487', '2025-11-08 22:28:16', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Informática\' grado 1. Notas registradas/actualizadas: 5');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('488', '2025-11-08 22:28:26', 'adriana', 'secretaria', 'Procesar promociones', 'Procesamiento de promociones para especialidad \'Informática\' grado 1. Promovidos/Graduados: 1, Reprobados: 0');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('489', '2025-11-08 22:46:51', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Camila Rodríguez Fernández en grado 2: Base de Datos (58).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('490', '2025-11-08 22:47:26', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Camila Rodríguez Fernández en grado 2: Base de Datos (90), Desarrollo Web (80), Programación II (70), Redes II (60).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('491', '2025-11-08 22:47:32', 'adriana', 'secretaria', 'Promover estudiante', 'Se promovió a Camila Rodríguez Fernández de grado 2 a 3.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('492', '2025-11-08 23:05:01', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Camila Rodríguez Fernández en grado 3: Inteligencia Artificial (80), logica tecnica de la programacion (75), Programación Avanzada (60), Proyecto de Software (65), Seguridad Informática (85).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('493', '2025-11-08 23:05:03', 'adriana', 'secretaria', 'Graduar estudiante', 'Se graduó a Camila Rodríguez Fernández tras completar el grado 3.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('494', '2025-11-08 23:06:25', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('495', '2025-11-08 23:06:33', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('496', '2025-11-09 06:00:18', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('497', '2025-11-09 06:00:22', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('498', '2025-11-09 15:28:33', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('499', '2025-11-09 09:53:23', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Electrónica\' grado 1. Notas registradas/actualizadas: 1');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('500', '2025-11-09 09:55:13', 'adriana', 'secretaria', 'Procesar promociones', 'Procesamiento de promociones para especialidad \'Electrónica\' grado 1. Promovidos/Graduados: 0, Reprobados: 0');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('501', '2025-11-09 09:58:23', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Valentina López Mendoza en grado 1: Programación I (58).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('502', '2025-11-09 09:58:29', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Valentina López Mendoza en grado 1: Programación I (60).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('503', '2025-11-09 10:09:39', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Abril Camacho Rojas; CI: 03121312378; Especialidad: Contabilidad. Asignaturas aprobadas 3er año: Análisis Financiero (100.00), Auditoría II (100.00), Contabilidad III (100.00), Gestión Tributaria (100.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('504', '2025-11-09 16:12:40', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('505', '2025-11-09 16:15:51', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('506', '2025-11-09 16:16:11', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('507', '2025-11-09 16:17:08', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('508', '2025-11-09 16:17:11', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('509', '2025-11-09 16:20:51', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('510', '2025-11-09 16:20:53', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('511', '2025-11-09 16:20:53', 'adriana', 'secretaria', 'Exportar certificado PDF', 'Se exportó a PDF el certificado de Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('512', '2025-11-09 16:21:12', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('513', '2025-11-09 16:26:49', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('514', '2025-11-09 16:27:52', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('515', '2025-11-09 16:28:07', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('516', '2025-11-09 12:12:54', 'adriana', 'secretaria', 'Matricular estudiante', 'Matriculación: Leonardo Díaz; CI: 99041602385; Especialidad: Administración; Grado: 1');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('517', '2025-11-09 18:22:01', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('518', '2025-11-09 18:23:19', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('519', '2025-11-09 18:31:48', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('520', '2025-11-09 18:31:56', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('521', '2025-11-09 18:34:48', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Camila Rodríguez Fernández; CI: 05121512346; Especialidad: Informática. Asignaturas aprobadas 3er año: Inteligencia Artificial (80.00), logica tecnica de la programacion (75.00), Programación Avanzada (60.00), Proyecto de Software (65.00), Seguridad Informática (85.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('522', '2025-11-09 18:35:53', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Inés Cárdenas Quintana; CI: 03121512430; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (60.00), Agronomía III (85.00), Gestión de Fincas (90.00), Proyecto Agrícola (95.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('523', '2025-11-09 18:42:17', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('524', '2025-11-09 18:42:20', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('525', '2025-11-09 18:42:49', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('526', '2025-11-09 18:42:53', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('527', '2025-11-09 21:00:32', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('528', '2025-11-09 21:00:36', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Inés Cárdenas Quintana; CI: 03121512430; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (60.00), Agronomía III (85.00), Gestión de Fincas (90.00), Proyecto Agrícola (95.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('529', '2025-11-09 21:20:28', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('530', '2025-11-09 21:20:33', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('531', '2025-11-09 22:08:01', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('532', '2025-11-09 22:08:06', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('533', '2025-11-09 16:33:34', 'adriana', 'secretaria', 'Editar estudiante', 'Actualización: Leonardo Díaz; CI: 99041602385');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('534', '2025-11-09 22:33:58', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('535', '2025-11-09 17:00:43', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 1: Administración I (86).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('536', '2025-11-09 17:01:15', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 1: Administración I (86).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('537', '2025-11-09 17:06:39', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 1: Administración I (86), Comunicación Empresarial (100).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('538', '2025-11-09 17:07:11', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 1: Administración I (86), Comunicación Empresarial (100), Contabilidad Básica (35).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('539', '2025-11-09 17:07:59', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 1: Administración I (86), Comunicación Empresarial (100), Contabilidad Básica (100), Derecho Laboral (100).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('540', '2025-11-09 17:08:17', 'adriana', 'secretaria', 'Promover estudiante', 'Se promovió a Leonardo Díaz de grado 1 a 2.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('541', '2025-11-09 18:02:03', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Informática\' grado 1. Notas registradas/actualizadas: 2');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('542', '2025-11-10 01:11:06', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('543', '2025-11-10 01:11:10', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('544', '2025-11-10 01:36:11', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('545', '2025-11-10 01:36:14', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('546', '2025-11-09 19:36:38', 'adriana', 'secretaria', 'Editar estudiante', 'Actualización: Leonardo Díaz; CI: 99041602385');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('547', '2025-11-10 01:37:49', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('548', '2025-11-10 01:37:57', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('549', '2025-12-17 23:16:17', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('550', '2025-12-17 23:16:27', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('551', '2025-12-17 23:16:31', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('552', '2025-12-17 23:16:49', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('553', '2025-12-17 23:18:30', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('554', '2025-12-17 23:21:01', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('555', '2025-12-17 23:21:04', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('556', '2025-12-18 03:42:41', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Inés Cárdenas Quintana; CI: 03121512430; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (60.00), Agronomía III (85.00), Gestión de Fincas (90.00), Proyecto Agrícola (95.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('557', '2025-12-18 03:42:44', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Ana Díaz Solís; CI: 04121512424; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (78.00), Agronomía III (78.00), Gestión de Fincas (78.00), Proyecto Agrícola (78.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('558', '2025-12-17 21:45:11', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Administración\' grado 2. Notas registradas/actualizadas: 7');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('559', '2025-12-18 03:48:16', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Ana Díaz Solís; CI: 04121512424; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (78.00), Agronomía III (78.00), Gestión de Fincas (78.00), Proyecto Agrícola (78.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('560', '2025-12-18 03:48:24', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Inés Cárdenas Quintana; CI: 03121512430; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (60.00), Agronomía III (85.00), Gestión de Fincas (90.00), Proyecto Agrícola (95.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('561', '2025-12-18 03:53:18', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Ana Díaz Solís; CI: 04121512424; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (78.00), Agronomía III (78.00), Gestión de Fincas (78.00), Proyecto Agrícola (78.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('562', '2025-12-17 21:56:21', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Ana Díaz Solís en grado 1: Agronomía I (95), Meteorología (89).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('563', '2025-12-17 21:58:40', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Ana Díaz Solís en grado 1: Agronomía I (95), Meteorología (89).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('564', '2025-12-17 21:59:02', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Ana Díaz Solís en grado 1: Agronomía I (95), Botánica (95), Meteorología (89).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('565', '2025-12-17 21:59:12', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Ana Díaz Solís en grado 1: Agronomía I (95), Botánica (95), Meteorología (89).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('566', '2025-12-17 21:59:45', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Ana Díaz Solís en grado 1: Agronomía I (95), Botánica (95), Meteorología (89).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('567', '2025-12-17 22:00:03', 'adriana', 'secretaria', 'Promover estudiante', 'Se promovió a Ana Díaz Solís de grado 1 a 2.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('568', '2025-12-17 22:00:23', 'adriana', 'secretaria', 'Promover estudiante', 'Se promovió a Ana Díaz Solís de grado 2 a 3.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('569', '2025-12-17 22:00:34', 'adriana', 'secretaria', 'Graduar estudiante', 'Se graduó a Ana Díaz Solís tras completar el grado 3.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('570', '2025-12-18 04:00:39', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Ana Díaz Solís; CI: 04121512424; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (78.00), Agronomía III (78.00), Gestión de Fincas (78.00), Proyecto Agrícola (78.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('571', '2025-12-18 04:03:59', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('572', '2025-12-18 04:04:03', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('573', '2026-01-20 15:00:08', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('574', '2026-01-20 15:00:14', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('575', '2026-01-20 15:00:21', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('576', '2026-01-20 15:00:54', 'leo', 'administrador', 'Exportar', 'Copia generada: storage/backups/backup_full_20260120_140054.sql');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('577', '2026-01-20 15:01:09', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('578', '2026-02-05 17:41:50', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('579', '2026-02-05 17:42:20', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('580', '2026-02-05 17:44:16', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('581', '2026-02-05 17:53:44', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('582', '2026-02-05 17:53:51', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('583', '2026-02-05 17:56:24', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('584', '2026-02-05 17:56:29', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('585', '2026-02-10 21:26:59', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('586', '2026-02-10 21:30:05', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Inés Cárdenas Quintana; CI: 03121512430; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (60.00), Agronomía III (85.00), Gestión de Fincas (90.00), Proyecto Agrícola (95.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('587', '2026-02-10 21:30:10', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('588', '2026-02-10 21:30:16', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('589', '2026-02-10 21:32:36', 'leo', 'administrador', 'Crear especialidad', 'Se creó la especialidad \'Adriana\' con nivel \'Técnico Medio\'.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('590', '2026-02-10 21:35:43', 'leo', 'administrador', 'Exportar', 'Copia generada: storage/backups/backup_full_20260210_203543.sql');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('591', '2026-02-10 21:36:07', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('592', '2026-02-10 21:36:38', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('593', '2026-03-03 16:23:15', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('594', '2026-03-03 16:27:43', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('595', '2026-03-03 16:27:46', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('596', '2026-03-03 16:36:31', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('597', '2026-03-03 16:36:35', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('598', '2026-03-03 16:36:37', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('599', '2026-03-03 17:16:27', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('600', '2026-03-03 17:16:31', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('601', '2026-03-03 17:17:12', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('602', '2026-03-03 20:48:17', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('603', '2026-03-03 21:43:15', 'leo', 'administrador', 'Consultar estadísticas', 'El usuario accedió al panel de estadísticas del centro.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('604', '2026-03-03 21:47:42', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('605', '2026-03-03 21:54:47', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('606', '2026-03-03 21:55:33', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('607', '2026-03-03 21:55:36', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('608', '2026-03-03 21:55:53', 'leo', 'administrador', 'Exportar', 'Copia generada: storage/backups/backup_full_20260303_205553.sql');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('609', '2026-03-03 21:56:31', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('610', '2026-03-03 22:22:02', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('611', '2026-03-03 22:26:16', 'leo', 'administrador', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('612', '2026-03-03 22:26:20', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('613', '2026-03-03 23:18:25', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('614', '2026-03-03 23:18:29', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('615', '2026-03-03 23:20:41', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('616', '2026-03-03 23:20:44', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('617', '2026-03-04 00:03:53', 'adriana', 'secretaria', 'Cierre de sesión', 'El usuario cerró sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('618', '2026-03-04 00:03:56', 'adriana', 'secretaria', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('619', '2026-03-03 18:20:49', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 2: Administración II (45).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('620', '2026-03-03 18:21:21', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 2: Administración II (45), Finanzas (67).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('621', '2026-03-03 18:31:19', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 2: Administración II (78), Finanzas (67).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('622', '2026-03-03 18:31:28', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 2: Administración II (78), Finanzas (67), Mercadotecnia (98), Recursos Humanos (4).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('623', '2026-03-03 18:31:35', 'adriana', 'secretaria', 'Registrar notas', 'Se registraron/actualizaron notas para Leonardo Díaz en grado 2: Administración II (78), Finanzas (67), Mercadotecnia (98), Recursos Humanos (90).');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('624', '2026-03-03 18:31:52', 'adriana', 'secretaria', 'Promover estudiante', 'Se promovió a Leonardo Díaz de grado 2 a 3.');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('625', '2026-03-03 18:32:32', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Informática\' grado 2. Notas registradas/actualizadas: 0');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('626', '2026-03-03 18:38:55', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Informática\' grado 2. Notas registradas/actualizadas: 0');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('627', '2026-03-03 18:39:24', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Informática\' grado 2. Notas registradas/actualizadas: 0');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('628', '2026-03-03 19:05:22', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Informática\' grado 2. Notas registradas/actualizadas: 1');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('629', '2026-03-03 19:05:41', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Informática\' grado 2. Notas registradas/actualizadas: 2');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('630', '2026-03-03 19:05:58', 'adriana', 'secretaria', 'Registro masivo de notas finales', 'Registro masivo de notas FINALES para especialidad \'Informática\' grado 2. Notas registradas/actualizadas: 4');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('631', '2026-03-03 19:06:36', 'adriana', 'secretaria', 'Procesar promociones', 'Procesamiento de promociones para especialidad \'Informática\' grado 2. Promovidos/Graduados: 1, Reprobados: 0');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('632', '2026-03-04 01:08:44', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Inés Cárdenas Quintana; CI: 03121512430; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (60.00), Agronomía III (85.00), Gestión de Fincas (90.00), Proyecto Agrícola (95.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('633', '2026-03-04 01:08:47', 'adriana', 'secretaria', 'Generar certificado', 'Se generó el certificado de estudios para Inés Cárdenas Quintana; CI: 03121512430; Especialidad: Agronomía. Asignaturas aprobadas 3er año: Agricultura Sostenible (60.00), Agronomía III (85.00), Gestión de Fincas (90.00), Proyecto Agrícola (95.00)');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('634', '2026-03-04 01:08:47', 'adriana', 'secretaria', 'Exportar certificado PDF', 'Se exportó a PDF el certificado de Inés Cárdenas Quintana; CI: 03121512430; Especialidad: Agronomía');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('635', '2026-03-03 19:09:49', 'adriana', 'secretaria', 'Editar estudiante', 'Actualización: Mateo Díaz perez; CI: 04121612351');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('636', '2026-03-03 19:15:23', 'adriana', 'secretaria', 'Dar de baja estudiante', 'Baja de estudiante: Mateo Díaz perez (CI: 04121612351). Especialidad: Informática. Grado: 3. Motivo: ELIMINACIÓN POR SECRETARÍA');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('637', '2026-03-04 01:21:07', 'leo', 'administrador', 'Inicio de sesión', 'El usuario inició sesión en el sistema');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('638', '2026-03-04 01:21:15', 'leo', 'administrador', 'Exportar', 'Copia generada: storage/backups/backup_full_20260304_002115.sql');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('639', '2026-03-04 01:21:31', 'leo', 'administrador', 'Eliminar Backup', 'Backup eliminado: backup_full_20260304_002115.sql');
+INSERT INTO `log_operaciones` (`id`, `fecha`, `usuario`, `rol`, `accion`, `descripcion`) VALUES ('640', '2026-03-04 01:21:33', 'leo', 'administrador', 'Eliminar Backup', 'Backup eliminado: backup_full_20251103_145716.sql');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `notas`
@@ -963,25 +1216,13 @@ CREATE TABLE `notas` (
   KEY `asignatura_id` (`asignatura_id`),
   CONSTRAINT `notas_ibfk_1` FOREIGN KEY (`estudiante_id`) REFERENCES `estudiantes` (`id`) ON DELETE CASCADE,
   CONSTRAINT `notas_ibfk_2` FOREIGN KEY (`asignatura_id`) REFERENCES `asignaturas` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=94 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=139 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `notas`
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('2', '91', '127', '3', '60.00', '2025-10-24 12:49:11');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('4', '91', '126', '3', '85.00', '2025-10-24 12:49:11');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('5', '91', '128', '3', '90.00', '2025-10-24 12:49:11');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('6', '91', '129', '3', '95.00', '2025-10-24 12:49:11');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('7', '10', '73', '1', '65.00', '2025-10-24 12:50:18');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('8', '10', '70', '1', '70.00', '2025-10-24 12:50:26');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('9', '10', '72', '1', '75.00', '2025-10-24 12:50:26');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('10', '10', '71', '1', '85.00', '2025-10-24 12:50:26');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('11', '10', '75', '2', '70.00', '2025-10-24 12:50:42');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('12', '10', '77', '2', '75.00', '2025-10-24 12:50:42');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('13', '10', '74', '2', '80.00', '2025-10-24 12:50:42');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('14', '10', '76', '2', '85.00', '2025-10-24 12:50:42');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('15', '10', '81', '3', '90.00', '2025-10-24 12:50:52');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('16', '10', '78', '3', '91.00', '2025-10-24 12:50:53');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('17', '10', '80', '3', '92.00', '2025-10-24 12:50:53');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('18', '10', '79', '3', '93.00', '2025-10-24 12:50:53');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('19', '85', '122', '2', '60.00', '2025-10-24 16:04:53');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('21', '85', '123', '2', '80.00', '2025-10-24 16:04:53');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('22', '85', '125', '2', '90.00', '2025-10-24 16:04:53');
@@ -994,35 +1235,34 @@ INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `f
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('37', '85', '126', '3', '78.00', '2025-10-24 16:05:53');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('38', '85', '128', '3', '78.00', '2025-10-24 16:05:53');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('39', '85', '129', '3', '78.00', '2025-10-24 16:05:53');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('44', '68', '110', '2', '89.00', '2025-10-24 16:21:11');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('45', '68', '113', '2', '56.00', '2025-10-24 16:21:11');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('46', '68', '112', '2', '89.00', '2025-10-24 16:21:11');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('47', '68', '111', '2', '100.00', '2025-10-24 16:21:11');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('44', '68', '110', '2', '89.00', '2025-12-17 21:45:11');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('45', '68', '113', '2', '56.00', '2025-12-17 21:45:11');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('46', '68', '112', '2', '89.00', '2025-12-17 21:45:11');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('47', '68', '111', '2', '100.00', '2025-12-17 21:45:11');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('48', '63', '106', '1', '85.00', '2025-10-26 22:23:09');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('50', '63', '109', '1', '90.00', '2025-10-26 22:23:09');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('55', '62', '107', '1', '85.00', '2025-10-26 22:23:09');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('56', '63', '107', '1', '60.00', '2025-10-26 22:33:44');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('57', '63', '108', '1', '90.00', '2025-10-26 22:43:20');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('58', '63', '110', '2', '50.00', '2025-10-26 22:44:18');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('59', '63', '113', '2', '45.00', '2025-10-26 22:44:26');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('60', '63', '112', '2', '67.00', '2025-10-26 22:56:43');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('61', '26', '82', '1', '70.00', '2025-10-26 23:14:19');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('62', '26', '84', '1', '85.00', '2025-10-26 23:14:19');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('63', '26', '85', '1', '99.00', '2025-10-26 23:14:19');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('64', '26', '83', '1', '100.00', '2025-10-26 23:14:19');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('65', '26', '88', '2', '65.00', '2025-10-26 23:28:12');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('66', '26', '86', '2', '70.00', '2025-10-26 23:28:12');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('67', '26', '87', '2', '75.00', '2025-10-26 23:28:12');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('68', '26', '89', '2', '80.00', '2025-10-26 23:28:12');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('69', '26', '92', '3', '80.00', '2025-10-26 23:29:36');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('70', '26', '91', '3', '85.00', '2025-10-26 23:29:43');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('71', '26', '90', '3', '90.00', '2025-10-26 23:29:43');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('72', '26', '93', '3', '95.00', '2025-10-26 23:29:43');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('81', '39', '92', '3', '100.00', '2025-10-28 20:56:11');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('82', '39', '91', '3', '100.00', '2025-10-28 20:56:21');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('83', '39', '90', '3', '100.00', '2025-10-28 20:56:21');
-INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('84', '39', '93', '3', '100.00', '2025-10-28 20:56:21');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('58', '63', '110', '2', '50.00', '2025-12-17 21:45:11');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('59', '63', '113', '2', '45.00', '2025-12-17 21:45:11');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('60', '63', '112', '2', '67.00', '2025-12-17 21:45:11');
 INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('89', '27', '84', '1', '45.00', '2025-10-29 00:20:42');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('94', '9', '70', '1', '60.00', '2025-11-09 18:02:03');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('110', '43', '94', '1', '48.00', '2025-11-09 09:53:23');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('111', '100', '106', '1', '86.00', '2025-11-09 17:00:43');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('112', '100', '109', '1', '100.00', '2025-11-09 17:06:39');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('113', '100', '107', '1', '100.00', '2025-11-09 17:07:11');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('114', '100', '108', '1', '100.00', '2025-11-09 17:07:59');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('116', '11', '73', '1', '95.00', '2025-11-09 18:02:03');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('124', '85', '118', '1', '95.00', '2025-12-17 21:54:16');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('125', '85', '121', '1', '89.00', '2025-12-17 21:54:16');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('126', '85', '120', '1', '95.00', '2025-12-17 21:57:20');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('127', '85', '119', '1', '89.00', '2025-12-17 21:59:38');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('128', '100', '110', '2', '78.00', '2026-03-03 18:20:49');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('129', '100', '113', '2', '67.00', '2026-03-03 18:21:21');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('130', '100', '112', '2', '98.00', '2026-03-03 18:31:28');
+INSERT INTO `notas` (`id`, `estudiante_id`, `asignatura_id`, `grado`, `nota`, `fecha_registro`) VALUES ('131', '100', '111', '2', '90.00', '2026-03-03 18:31:28');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `notas_bajas`
@@ -1039,13 +1279,17 @@ CREATE TABLE `notas_bajas` (
   KEY `estudiante_baja_id` (`estudiante_baja_id`),
   KEY `asignatura_id` (`asignatura_id`),
   CONSTRAINT `notas_bajas_ibfk_1` FOREIGN KEY (`estudiante_baja_id`) REFERENCES `estudiantes_bajas` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `notas_bajas`
 INSERT INTO `notas_bajas` (`id`, `estudiante_baja_id`, `asignatura_id`, `asignatura_nombre`, `grado`, `nota`, `fecha_registro_original`) VALUES ('1', '2', '94', 'Electrónica Básica', '1', '100.00', '2025-10-30 01:26:18');
 INSERT INTO `notas_bajas` (`id`, `estudiante_baja_id`, `asignatura_id`, `asignatura_nombre`, `grado`, `nota`, `fecha_registro_original`) VALUES ('2', '2', '95', 'Matemática Técnica', '1', '15.00', '2025-10-30 01:26:18');
 INSERT INTO `notas_bajas` (`id`, `estudiante_baja_id`, `asignatura_id`, `asignatura_nombre`, `grado`, `nota`, `fecha_registro_original`) VALUES ('3', '2', '96', 'Dibujo Técnico', '1', '59.00', '2025-10-30 01:26:18');
 INSERT INTO `notas_bajas` (`id`, `estudiante_baja_id`, `asignatura_id`, `asignatura_nombre`, `grado`, `nota`, `fecha_registro_original`) VALUES ('4', '2', '97', 'Física Aplicada', '1', '10.00', '2025-10-30 01:26:18');
+INSERT INTO `notas_bajas` (`id`, `estudiante_baja_id`, `asignatura_id`, `asignatura_nombre`, `grado`, `nota`, `fecha_registro_original`) VALUES ('8', '4', '74', 'Programación II', '2', '96.00', '2026-03-03 19:05:58');
+INSERT INTO `notas_bajas` (`id`, `estudiante_baja_id`, `asignatura_id`, `asignatura_nombre`, `grado`, `nota`, `fecha_registro_original`) VALUES ('9', '4', '75', 'Base de Datos', '2', '87.00', '2026-03-03 19:05:58');
+INSERT INTO `notas_bajas` (`id`, `estudiante_baja_id`, `asignatura_id`, `asignatura_nombre`, `grado`, `nota`, `fecha_registro_original`) VALUES ('10', '4', '76', 'Redes II', '2', '95.00', '2026-03-03 19:05:58');
+INSERT INTO `notas_bajas` (`id`, `estudiante_baja_id`, `asignatura_id`, `asignatura_nombre`, `grado`, `nota`, `fecha_registro_original`) VALUES ('11', '4', '77', 'Desarrollo Web', '2', '97.00', '2026-03-03 19:05:58');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `representantes`
@@ -1058,7 +1302,7 @@ CREATE TABLE `representantes` (
   `telefono` varchar(30) DEFAULT NULL,
   `centro_trabajo` varchar(150) DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=195 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=201 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `representantes`
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('11', 'Carlos Martínez Pérez', 'PADRE', 'Ingeniero', '52849123', 'Empresa de Telecomunicaciones');
@@ -1071,8 +1315,6 @@ INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefo
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('20', 'Isabel Mendoza Ponce', 'MADRE', 'Secretaria', '52765432', 'Gobierno Municipal');
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('21', 'Jorge Silva Ortega', 'PADRE', 'Arquitecto', '52432198', 'Empresa Constructora');
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('22', 'Patricia Rojas Medina', 'MADRE', 'Psicóloga', '52654321', 'Centro de Salud Mental');
-INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('23', 'Ricardo Vargas Salazar', 'PADRE', 'Periodista', '52321987', 'Periódico Local');
-INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('24', 'Elena Cruz Mora', 'MADRE', 'Dentista', '52843210', 'Clínica Dental');
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('25', 'Armando Peña Reyes', 'PADRE', 'Informático', '52198765', 'Centro de Cómputo');
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('26', 'Sofia Delgado Campos', 'MADRE', 'Bióloga', '52732109', 'Laboratorio de Investigación');
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('27', 'Héctor Morales Soto', 'PADRE', 'Comerciante', '52409876', 'Tienda Mixta');
@@ -1227,6 +1469,10 @@ INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefo
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('188', 'Querubina Rodríguez Díaz', 'MADRE', 'Paleomagnetismo', '52876522', 'Laboratorio de Paleomagnetismo');
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('189', 'Raimundo Pérez González', 'PADRE', 'Ingeniero de Larvicidas', '52345687', 'Fábrica de Larvicidas');
 INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('190', 'Soledad González Pérez', 'MADRE', 'Micropaleontología', '52637822', 'Laboratorio de Micropaleontología');
+INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('197', 'Ramon', 'PADRE', 'vago', '12345678', 'ninguno');
+INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('198', 'Dinorah', 'MADRE', 'Contadora', '87654321', 'Servicio');
+INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('199', 'Fernando Díaz', 'PADRE', 'Dependiente', '55628135', 'Restaurant El Marino');
+INSERT INTO `representantes` (`id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('200', 'Idania Gonzalez', 'MADRE', 'Recursos Humanos', '52049487', 'UJC Provincial');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `representantes_bajas`
@@ -1242,13 +1488,17 @@ CREATE TABLE `representantes_bajas` (
   PRIMARY KEY (`id`),
   KEY `estudiante_baja_id` (`estudiante_baja_id`),
   CONSTRAINT `representantes_bajas_ibfk_1` FOREIGN KEY (`estudiante_baja_id`) REFERENCES `estudiantes_bajas` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `representantes_bajas`
 INSERT INTO `representantes_bajas` (`id`, `estudiante_baja_id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('1', '1', 'Miguel Sánchez Ruiz', 'PADRE', 'Agricultor', '52345678', 'Cooperativa Agrícola');
 INSERT INTO `representantes_bajas` (`id`, `estudiante_baja_id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('2', '1', 'Laura Ramírez Mendoza', 'MADRE', 'Contadora', '52987654', 'Oficina Tributaria');
 INSERT INTO `representantes_bajas` (`id`, `estudiante_baja_id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('4', '2', 'Santiago Fuentes Díaz', 'PADRE', 'Ingeniero Alimenticio', '52210989', 'Empresa de Alimentos');
 INSERT INTO `representantes_bajas` (`id`, `estudiante_baja_id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('5', '2', 'Tania Ríos López', 'MADRE', 'Oncóloga', '52890125', 'Instituto Oncológico');
+INSERT INTO `representantes_bajas` (`id`, `estudiante_baja_id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('7', '3', 'Fernando Díaz García', 'PADRE', 'Dependiente', '55628135', 'Restaurant El Marino');
+INSERT INTO `representantes_bajas` (`id`, `estudiante_baja_id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('8', '3', 'Idania González Rodríguez', 'MADRE', 'Tecnico en Personal', '52049487', 'UJC Provincial');
+INSERT INTO `representantes_bajas` (`id`, `estudiante_baja_id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('9', '4', 'Ricardo Vargas Salazar', 'PADRE', 'Periodista', '52321987', 'Periódico Local');
+INSERT INTO `representantes_bajas` (`id`, `estudiante_baja_id`, `nombre`, `parentesco`, `ocupacion`, `telefono`, `centro_trabajo`) VALUES ('10', '4', 'Elena Cruz Mora', 'MADRE', 'Dentista', '52843210', 'Clínica Dental');
 
 -- --------------------------------------------------------
 -- Estructura para tabla: `usuario`
@@ -1264,7 +1514,7 @@ CREATE TABLE `usuario` (
   `activo` tinyint(1) NOT NULL DEFAULT 1,
   PRIMARY KEY (`id`),
   UNIQUE KEY `user` (`user`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 -- Volcado de datos para tabla: `usuario`
 INSERT INTO `usuario` (`id`, `user`, `pass`, `nombre`, `apellidos`, `telefono`, `rol`, `activo`) VALUES ('1', 'leo', '$2y$10$o0dbdmEgYCVv/ZRMdcGSXOWzjo7VKgWsx3HOCw5V8s0xzAZ4Km47i', 'Leonardo', 'Díaz', '52049116', 'administrador', '1');

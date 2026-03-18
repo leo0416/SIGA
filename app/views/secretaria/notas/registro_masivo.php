@@ -187,7 +187,64 @@
       50% { transform: translateY(-10px); }
     }
     
-    /* Estilos específicos para la tabla de notas */
+    /* Estilos para la tabla responsiva */
+    .table-responsive-custom {
+        overflow-x: auto;
+        border: 1px solid #dee2e6;
+        border-radius: 10px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    .table-custom {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+    }
+    
+    .table-custom thead {
+        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+        color: white;
+    }
+    
+    .table-custom th {
+        font-weight: 600;
+        font-size: 0.8rem;
+        padding: 12px 8px;
+        text-align: center;
+        white-space: nowrap;
+        border: none;
+    }
+    
+    .table-custom td {
+        padding: 8px 6px;
+        vertical-align: middle;
+        border-bottom: 1px solid #e9ecef;
+        text-align: center;
+    }
+    
+    .table-custom tbody tr {
+        transition: all 0.3s ease;
+    }
+    
+    .table-custom tbody tr:hover {
+        background-color: #f8f9fa;
+        transform: translateY(-1px);
+    }
+    
+    .estudiante-info {
+        text-align: left;
+        font-weight: 600;
+        color: var(--primary-color);
+        font-size: 0.85rem;
+        line-height: 1.3;
+    }
+    
+    .estudiante-ci {
+        font-size: 0.75rem;
+        color: #6c757d;
+        font-weight: normal;
+    }
+    
     .nota-input {
         width: 70px;
         text-align: center;
@@ -196,6 +253,7 @@
         border: 2px solid #e9ecef;
         border-radius: 8px;
         transition: all 0.3s ease;
+        margin: 0 auto;
     }
     
     .nota-input:focus {
@@ -204,106 +262,12 @@
         transform: scale(1.05);
     }
     
-    .table th {
-        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-        color: white;
-        position: sticky;
-        top: 0;
-        font-size: 0.8rem;
-        padding: 12px 8px;
-        border: none;
-        font-weight: 600;
-    }
-    
-    .estudiante-column {
-        position: sticky;
-        left: 0;
-        background: linear-gradient(135deg, #f8f9fa, #e9ecef);
-        z-index: 2;
-        min-width: 200px;
-        max-width: 200px;
-        font-size: 0.85rem;
-        padding: 10px 12px;
-        border-right: 2px solid #dee2e6;
-    }
-    
-    .asignatura-header {
-        text-align: center;
-        white-space: nowrap;
-        font-size: 0.75rem;
-        font-weight: bold;
-        padding: 12px 6px;
-        min-width: 70px;
-        max-width: 80px;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    }
-    
-    .table-container {
-        max-height: 65vh;
-        overflow: auto;
-        border: 1px solid #dee2e6;
-        border-radius: 10px;
-        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-    }
-    
-    .aprobado { 
-        background: linear-gradient(135deg, #d4edda, #c3e6cb) !important; 
-        border-left: 4px solid var(--success-color);
-    }
-    
-    .reprobado { 
-        background: linear-gradient(135deg, #f8d7da, #f5c6cb) !important; 
-        border-left: 4px solid var(--danger-color);
-    }
-    
-    .promocion-pendiente { 
-        background: linear-gradient(135deg, #fff3cd, #ffeaa7) !important; 
-        border-left: 4px solid var(--warning-color);
-    }
-    
-    .table td {
-        padding: 8px 6px;
-        vertical-align: middle;
-        border-bottom: 1px solid #e9ecef;
-    }
-    
-    .nombre-estudiante {
-        font-weight: 600;
-        font-size: 0.85rem;
-        line-height: 1.2;
-        color: var(--primary-color);
-    }
-    
-    .ci-estudiante {
-        font-size: 0.75rem;
-        color: #6c757d;
-        line-height: 1.2;
-    }
-    
     .estado-badge {
         font-size: 0.7rem;
         padding: 6px 10px;
         border-radius: 20px;
         font-weight: 600;
-    }
-    
-    .asignatura-cell {
-        min-width: 70px;
-        text-align: center;
-        padding: 6px 4px;
-        background: white;
-    }
-    
-    .estado-column {
-        min-width: 100px;
-        text-align: center;
-        position: sticky;
-        right: 0;
-        background: linear-gradient(135deg, #f8f9fa, #e9ecef);
-        z-index: 1;
-        border-left: 2px solid #dee2e6;
+        white-space: nowrap;
     }
     
     .info-card {
@@ -349,86 +313,7 @@
         border-radius: 10px;
         margin: 1rem 0;
         border-left: 4px solid var(--accent-color);
-    }
-
-    /* Cards para móviles */
-    .estudiante-card {
-        background: white;
-        border-radius: 12px;
-        padding: 1.5rem;
-        margin-bottom: 1rem;
-        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        border-left: 4px solid var(--accent-color);
-    }
-    
-    .estudiante-header {
-        display: flex;
-        justify-content: space-between;
-        align-items: flex-start;
-        margin-bottom: 1rem;
-        flex-wrap: wrap;
-        gap: 0.5rem;
-    }
-    
-    .estudiante-name {
-        font-weight: bold;
-        color: var(--primary-color);
-        font-size: 1rem;
-        line-height: 1.3;
-    }
-    
-    .estudiante-ci {
         font-size: 0.9rem;
-        color: #6c757d;
-    }
-    
-    .estudiante-status {
-        font-size: 0.8rem;
-        padding: 0.4rem 0.8rem;
-        border-radius: 20px;
-        font-weight: 600;
-    }
-    
-    .asignaturas-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
-        gap: 0.8rem;
-        margin-top: 1rem;
-    }
-    
-    .asignatura-item {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 0.3rem;
-        padding: 0.8rem;
-        background: #f8f9fa;
-        border-radius: 8px;
-        border: 1px solid #e9ecef;
-    }
-    
-    .asignatura-label {
-        font-size: 0.7rem;
-        font-weight: 600;
-        color: var(--primary-color);
-        text-align: center;
-        line-height: 1.2;
-    }
-    
-    .mobile-nota-input {
-        width: 100%;
-        max-width: 80px;
-        text-align: center;
-        padding: 0.4rem;
-        font-size: 0.85rem;
-        border: 2px solid #e9ecef;
-        border-radius: 6px;
-        transition: all 0.3s ease;
-    }
-    
-    .mobile-nota-input:focus {
-        border-color: var(--secondary-color);
-        box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
     }
     
     .actions-container {
@@ -441,105 +326,76 @@
         flex-wrap: wrap;
     }
     
-    /* Media Queries específicas */
-    @media (max-width: 1200px) {
-        .card-body-custom {
-            padding: 1.2rem;
-        }
-        
-        .section-body {
-            padding: 1.2rem;
-        }
-        
-        .estudiante-column {
-            min-width: 180px;
-            max-width: 180px;
-        }
-    }
-    
-    @media (max-width: 992px) {
-        .main-container {
-            padding: 10px;
-        }
-        
-        .card-body-custom {
-            padding: 1rem;
-        }
-        
-        .section-body {
-            padding: 1rem;
-        }
-        
-        .table-container {
-            max-height: 50vh;
-        }
-        
-        .estudiante-column {
-            min-width: 160px;
-            max-width: 160px;
-        }
-        
-        .stats-grid {
-            grid-template-columns: repeat(2, 1fr);
-        }
-        
-        .asignatura-header {
-            min-width: 60px;
-            max-width: 60px;
-            font-size: 0.7rem;
-        }
-    }
-    
+    /* Media queries para móvil: convertir tabla en cards */
     @media (max-width: 768px) {
-        .card-header-custom {
+        .table-responsive-custom {
+            overflow-x: visible;
+            border: none;
+            box-shadow: none;
+        }
+        
+        .table-custom,
+        .table-custom thead,
+        .table-custom tbody,
+        .table-custom tr,
+        .table-custom th,
+        .table-custom td {
+            display: block;
+        }
+        
+        .table-custom thead {
+            display: none; /* Ocultar cabecera en móvil */
+        }
+        
+        .table-custom tr {
+            margin-bottom: 1rem;
+            border: 1px solid #dee2e6;
+            border-radius: 10px;
             padding: 1rem;
+            background: white;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            position: relative;
         }
         
-        .card-header-custom h2 {
-            font-size: 1.4rem;
-        }
-        
-        .table-container {
-            display: none; /* Ocultamos tabla en móviles */
-        }
-        
-        .estudiantes-cards-container {
-            display: block; /* Mostramos cards en móviles */
-        }
-        
-        .actions-container {
-            flex-direction: column;
+        .table-custom td {
+            display: flex;
+            justify-content: space-between;
             align-items: center;
-            gap: 0.75rem;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #f1f3f4;
+            text-align: right;
         }
         
-        .btn-primary-custom,
-        .btn-success-custom,
-        .btn-warning-custom {
-            max-width: 100%;
+        .table-custom td:last-child {
+            border-bottom: none;
         }
         
-        .section-header h4 {
-            font-size: 1.1rem;
+        .table-custom td::before {
+            content: attr(data-label);
+            font-weight: 600;
+            color: var(--primary-color);
+            text-align: left;
+            padding-right: 1rem;
         }
         
-        .stats-grid {
-            grid-template-columns: 1fr;
-            gap: 0.8rem;
+        .estudiante-info {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            display: block;
+            text-align: left;
         }
         
-        .asignaturas-grid {
-            grid-template-columns: repeat(2, 1fr);
+        .nota-input {
+            max-width: 80px;
+            margin: 0;
+        }
+        
+        .estado-badge {
+            font-size: 0.8rem;
         }
         
         .leyenda-container {
-            font-size: 0.85rem;
-        }
-    }
-    
-    @media (min-width: 769px) {
-        .estudiantes-cards-container {
-            display: none; /* Ocultamos cards en desktop */
+            font-size: 0.8rem;
         }
     }
     
@@ -552,76 +408,13 @@
             padding: 0.8rem;
         }
         
-        .section-body {
-            padding: 0.8rem;
-        }
-        
-        .estudiante-card {
-            padding: 1rem;
-            margin-bottom: 0.8rem;
-        }
-        
-        .estudiante-header {
-            flex-direction: column;
-            align-items: flex-start;
-            gap: 0.5rem;
-        }
-        
-        .asignaturas-grid {
+        .stats-grid {
             grid-template-columns: 1fr;
+            gap: 0.8rem;
         }
         
-        .asignatura-item {
-            flex-direction: row;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0.6rem;
-        }
-        
-        .asignatura-label {
-            font-size: 0.75rem;
-            text-align: left;
-            flex: 1;
-        }
-        
-        .mobile-nota-input {
+        .nota-input {
             max-width: 70px;
-        }
-        
-        .info-card {
-            padding: 1rem;
-        }
-        
-        .modal-body {
-            padding: 1.5rem;
-        }
-        
-        .modal-header,
-        .modal-footer {
-            padding: 1rem;
-        }
-    }
-    
-    @media (max-width: 400px) {
-        .estudiante-name {
-            font-size: 0.9rem;
-        }
-        
-        .estudiante-status {
-            font-size: 0.75rem;
-            padding: 0.3rem 0.6rem;
-        }
-        
-        .stat-card {
-            padding: 0.8rem;
-        }
-        
-        .stat-number {
-            font-size: 1.1rem;
-        }
-        
-        .asignatura-item {
-            padding: 0.5rem;
         }
     }
     
@@ -629,7 +422,8 @@
     @media (prefers-reduced-motion: reduce) {
         .btn-primary-custom:hover,
         .btn-success-custom:hover,
-        .btn-warning-custom:hover {
+        .btn-warning-custom:hover,
+        .table-custom tbody tr:hover {
             transform: none;
         }
         
@@ -755,17 +549,17 @@
                             <p class="mb-0">Ingrese las notas finales (0-100) para cada estudiante y asignatura. Los estudiantes serán promovidos automáticamente cuando TODAS sus asignaturas tengan una calificación ≥ 60 puntos.</p>
                         </div>
 
-                        <!-- Sección de la Tabla (Desktop) -->
-                        <div class="section-card table-container">
+                        <!-- Tabla Responsiva (única) -->
+                        <div class="section-card">
                             <div class="section-header">
                                 <h4><i class="fas fa-edit"></i>Registro de Notas</h4>
                             </div>
                             <div class="section-body p-0">
-                                <div class="table-container">
-                                    <table class="table table-hover mb-0">
+                                <div class="table-responsive-custom">
+                                    <table class="table-custom">
                                         <thead>
                                             <tr>
-                                                <th class="estudiante-column">Estudiante / CI</th>
+                                                <th>Estudiante / CI</th>
                                                 <?php foreach ($asignaturas as $asignatura): 
                                                     $nombre_asignatura = $asignatura['nombre'];
                                                     $abreviatura = $nombre_asignatura;
@@ -805,11 +599,11 @@
                                                         }
                                                     }
                                                 ?>
-                                                    <th class="asignatura-header" title="<?= htmlspecialchars($nombre_asignatura) ?>">
+                                                    <th title="<?= htmlspecialchars($nombre_asignatura) ?>">
                                                         <?= htmlspecialchars($abreviatura) ?>
                                                     </th>
                                                 <?php endforeach; ?>
-                                                <th class="estado-column">Estado</th>
+                                                <th>Estado</th>
                                             </tr>
                                         </thead>
                                         <tbody>
@@ -832,25 +626,30 @@
                                                 }
                                                 
                                                 $clase_fila = '';
+                                                $estado_texto = '';
+                                                $estado_clase = '';
                                                 if ($todas_notas_ingresadas) {
                                                     $clase_fila = $todas_aprobadas ? 'aprobado' : 'reprobado';
+                                                    $estado_texto = $todas_aprobadas ? '✅ Aprobado' : '❌ Reprobado';
+                                                    $estado_clase = $todas_aprobadas ? 'bg-success' : 'bg-danger';
                                                 } elseif ($tiene_notas) {
                                                     $clase_fila = 'promocion-pendiente';
+                                                    $estado_texto = '⏳ Pendiente';
+                                                    $estado_clase = 'bg-warning';
+                                                } else {
+                                                    $estado_texto = '📝 Sin notas';
+                                                    $estado_clase = 'bg-secondary';
                                                 }
                                             ?>
                                                 <tr class="<?= $clase_fila ?>">
-                                                    <td class="estudiante-column">
-                                                        <div class="nombre-estudiante">
-                                                            <?= htmlspecialchars($estudiante['nombre'] . ' ' . $estudiante['apellidos']) ?>
-                                                        </div>
-                                                        <div class="ci-estudiante">
-                                                            <?= htmlspecialchars($estudiante['carnet_identidad']) ?>
-                                                        </div>
+                                                    <td data-label="Estudiante" class="estudiante-info">
+                                                        <?= htmlspecialchars($estudiante['nombre'] . ' ' . $estudiante['apellidos']) ?>
+                                                        <div class="estudiante-ci"><?= htmlspecialchars($estudiante['carnet_identidad']) ?></div>
                                                     </td>
                                                     <?php foreach ($asignaturas as $asignatura): 
                                                         $nota_existente = isset($notas_existentes[$estudiante['id']][$asignatura['id']]) ? $notas_existentes[$estudiante['id']][$asignatura['id']] : '';
                                                     ?>
-                                                        <td class="asignatura-cell">
+                                                        <td data-label="<?= htmlspecialchars($asignatura['nombre']) ?>">
                                                             <input type="number" 
                                                                    name="notas[<?= $estudiante['id'] ?>_<?= $asignatura['id'] ?>]" 
                                                                    class="form-control nota-input" 
@@ -862,18 +661,8 @@
                                                                    title="Nota para <?= htmlspecialchars($asignatura['nombre']) ?>">
                                                         </td>
                                                     <?php endforeach; ?>
-                                                    <td class="estado-column">
-                                                        <?php if ($todas_notas_ingresadas): ?>
-                                                            <?php if ($todas_aprobadas): ?>
-                                                                <span class="badge bg-success estado-badge">✅ Aprobado</span>
-                                                            <?php else: ?>
-                                                                <span class="badge bg-danger estado-badge">❌ Reprobado</span>
-                                                            <?php endif; ?>
-                                                        <?php elseif ($tiene_notas): ?>
-                                                            <span class="badge bg-warning estado-badge">⏳ Pendiente</span>
-                                                        <?php else: ?>
-                                                            <span class="badge bg-secondary estado-badge">📝 Sin notas</span>
-                                                        <?php endif; ?>
+                                                    <td data-label="Estado">
+                                                        <span class="badge <?= $estado_clase ?> estado-badge"><?= $estado_texto ?></span>
                                                     </td>
                                                 </tr>
                                             <?php endforeach; ?>
@@ -929,123 +718,6 @@
                                     }
                                     echo '<div class="mt-2">' . implode(' | ', $leyenda) . '</div>';
                                     ?>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Sección de Cards (Móviles) -->
-                        <div class="estudiantes-cards-container">
-                            <div class="section-card">
-                                <div class="section-header">
-                                    <h4><i class="fas fa-edit"></i>Registro de Notas</h4>
-                                </div>
-                                <div class="section-body">
-                                    <?php foreach ($estudiantes as $estudiante): 
-                                        $todas_notas_ingresadas = true;
-                                        $todas_aprobadas = true;
-                                        $tiene_notas = false;
-                                        
-                                        foreach ($asignaturas as $asignatura) {
-                                            $nota_existente = isset($notas_existentes[$estudiante['id']][$asignatura['id']]) ? $notas_existentes[$estudiante['id']][$asignatura['id']] : null;
-                                            if ($nota_existente !== null) {
-                                                $tiene_notas = true;
-                                                if ($nota_existente < 60) {
-                                                    $todas_aprobadas = false;
-                                                }
-                                            } else {
-                                                $todas_notas_ingresadas = false;
-                                                $todas_aprobadas = false;
-                                            }
-                                        }
-                                        
-                                        $status_class = '';
-                                        $status_text = '';
-                                        if ($todas_notas_ingresadas) {
-                                            $status_class = $todas_aprobadas ? 'bg-success' : 'bg-danger';
-                                            $status_text = $todas_aprobadas ? '✅ Aprobado' : '❌ Reprobado';
-                                        } elseif ($tiene_notas) {
-                                            $status_class = 'bg-warning';
-                                            $status_text = '⏳ Pendiente';
-                                        } else {
-                                            $status_class = 'bg-secondary';
-                                            $status_text = '📝 Sin notas';
-                                        }
-                                    ?>
-                                        <div class="estudiante-card">
-                                            <div class="estudiante-header">
-                                                <div>
-                                                    <div class="estudiante-name">
-                                                        <?= htmlspecialchars($estudiante['nombre'] . ' ' . $estudiante['apellidos']) ?>
-                                                    </div>
-                                                    <div class="estudiante-ci">
-                                                        <?= htmlspecialchars($estudiante['carnet_identidad']) ?>
-                                                    </div>
-                                                </div>
-                                                <span class="badge <?= $status_class ?> estudiante-status">
-                                                    <?= $status_text ?>
-                                                </span>
-                                            </div>
-                                            
-                                            <div class="asignaturas-grid">
-                                                <?php foreach ($asignaturas as $asignatura): 
-                                                    $nota_existente = isset($notas_existentes[$estudiante['id']][$asignatura['id']]) ? $notas_existentes[$estudiante['id']][$asignatura['id']] : '';
-                                                    
-                                                    $nombre_asignatura = $asignatura['nombre'];
-                                                    $abreviatura = $nombre_asignatura;
-                                                    
-                                                    $abreviaturas = array(
-                                                        'programación' => 'Prog',
-                                                        'matemática' => 'Mat',
-                                                        'contabilidad' => 'Cont',
-                                                        'administración' => 'Admin',
-                                                        'electrónica' => 'Elect',
-                                                        'agronomía' => 'Agro',
-                                                        'sistemas' => 'Sist',
-                                                        'redes' => 'Redes',
-                                                        'base de datos' => 'BD',
-                                                        'desarrollo web' => 'Web',
-                                                        'seguridad' => 'Seg',
-                                                        'proyecto' => 'Proy'
-                                                    );
-                                                    
-                                                    foreach ($abreviaturas as $palabra => $abrev) {
-                                                        if (stripos($nombre_asignatura, $palabra) !== false) {
-                                                            $abreviatura = str_ireplace($palabra, $abrev, $nombre_asignatura);
-                                                            break;
-                                                        }
-                                                    }
-                                                    
-                                                    if (strlen($abreviatura) > 12) {
-                                                        $palabras = explode(' ', $nombre_asignatura);
-                                                        $abreviatura = '';
-                                                        foreach ($palabras as $palabra) {
-                                                            if (strlen($palabra) > 0) {
-                                                                $abreviatura .= strtoupper(substr($palabra, 0, 1));
-                                                            }
-                                                        }
-                                                        if (strlen($abreviatura) > 4) {
-                                                            $abreviatura = substr($abreviatura, 0, 4);
-                                                        }
-                                                    }
-                                                ?>
-                                                    <div class="asignatura-item">
-                                                        <span class="asignatura-label" title="<?= htmlspecialchars($nombre_asignatura) ?>">
-                                                            <?= htmlspecialchars($abreviatura) ?>
-                                                        </span>
-                                                        <input type="number" 
-                                                               name="notas[<?= $estudiante['id'] ?>_<?= $asignatura['id'] ?>]" 
-                                                               class="form-control mobile-nota-input" 
-                                                               min="0" 
-                                                               max="100" 
-                                                               step="0.01" 
-                                                               value="<?= $nota_existente ?>" 
-                                                               placeholder="--"
-                                                               title="Nota para <?= htmlspecialchars($asignatura['nombre']) ?>">
-                                                    </div>
-                                                <?php endforeach; ?>
-                                            </div>
-                                        </div>
-                                    <?php endforeach; ?>
                                 </div>
                             </div>
                         </div>
@@ -1116,9 +788,8 @@
     <script>
         // Función para mostrar el modal
         function mostrarModal() {
-            // Validar que haya al menos una nota ingresada antes de mostrar el modal
             let algunaNotaIngresada = false;
-            const inputs = document.querySelectorAll('.nota-input, .mobile-nota-input');
+            const inputs = document.querySelectorAll('.nota-input');
             
             inputs.forEach(input => {
                 if (input.value.trim() !== '') {
@@ -1131,28 +802,31 @@
                 return;
             }
             
-            // Mostrar el modal usando Bootstrap
             const modal = new bootstrap.Modal(document.getElementById('confirmModal'));
             modal.show();
         }
 
         // Función para enviar el formulario
         function enviarFormulario() {
-            // Cerrar el modal primero
             const modal = bootstrap.Modal.getInstance(document.getElementById('confirmModal'));
             modal.hide();
-            
-            // Enviar el formulario
             document.getElementById('formNotas').submit();
         }
 
-        // Validación del formulario
+        // Validación y normalización al enviar
         document.getElementById('formNotas')?.addEventListener('submit', function(e) {
+            // Normalizar separador decimal: reemplazar coma por punto
+            document.querySelectorAll('.nota-input').forEach(input => {
+                if (input.value.includes(',')) {
+                    input.value = input.value.replace(',', '.');
+                }
+            });
+
+            // Validar que haya al menos una nota y que todas sean válidas
             let algunaNotaIngresada = false;
             let notasInvalidas = false;
             
-            const inputs = document.querySelectorAll('.nota-input, .mobile-nota-input');
-            inputs.forEach(input => {
+            document.querySelectorAll('.nota-input').forEach(input => {
                 const valor = input.value.trim();
                 if (valor !== '') {
                     algunaNotaIngresada = true;
@@ -1179,8 +853,8 @@
             }
         });
 
-        // Mejorar UX
-        document.querySelectorAll('.nota-input, .mobile-nota-input').forEach((input, index, inputs) => {
+        // Mejorar UX: navegación con Enter y selección al focus
+        document.querySelectorAll('.nota-input').forEach((input, index, inputs) => {
             input.addEventListener('keypress', function(e) {
                 if (e.key === 'Enter') {
                     e.preventDefault();

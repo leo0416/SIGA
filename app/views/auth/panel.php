@@ -442,7 +442,7 @@ $hora_actual = date('g:i A');
                         </div>
                         <div class="action-text">Generar Certificados</div>
                     </a>
-                    <a href="<?= BASE_URL ?>/secretaria/estudiantes/bajas" class="action-btn">
+                    <a href="<?= BASE_URL ?>/secretaria/bajas" class="action-btn">
                         <div class="action-icon">
                             <i class="fas fa-chart-bar"></i>
                         </div>
@@ -498,7 +498,7 @@ $hora_actual = date('g:i A');
 
         <!-- Footer -->
         <footer class="footer">
-            <p>&copy; 2024 SIGA - Sistema de Información y Gestión Académica. Todos los derechos reservados.</p>
+            <p>&copy; 2026 SIGA - Sistema de Información y Gestión Académica. Todos los derechos reservados.</p>
         </footer>
     </div>
 
